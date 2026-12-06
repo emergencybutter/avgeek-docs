@@ -37,23 +37,7 @@ Drop into the left seat. In the **Duckworks DC-3 Improvement Mod** (for Microsof
 
 Before you touch a single switch, I want to tell you about the **single funniest—and deadliest—unit conversion trap** in this cockpit.
 
-Look at the Airspeed Indicator in front of your face *(View 1)*. It does **not** read knots. It reads **statute Miles Per Hour (MPH)**—the same miles per hour on your car's speedometer (unless you specifically installed a third-party knots-gauge mod). Now, a nautical mile is 6,076 feet; a statute mile is 5,280 feet. That is a **15% difference**. If your brain is used to modern jets and you try to rotate at "80" thinking you're at 80 knots, you're actually only doing **69.5 knots**—right on the ragged edge of stalling and way below your single-engine control speed! Throughout our flight together, I'll always give you **`MPH (Knots)`** so you can read the painted dial straight off the panel without doing mental fractions while wrestling 2,400 horsepower.
-
-### Finding Your Way Around the Duckworks Cockpit
-Duckworks wires up ten custom camera views (`Ctrl + 1` through `Ctrl + 0`) so you don't have to crane your neck like an owl:
-
-| View | Where You're Looking | What Lives Here |
-| :--- | :--- | :--- |
-| **1** | **Pilot Panel** | Flight instruments: ASI (in MPH!), attitude indicator, altimeter, VSI, gyro compass |
-| **2** | **Middle Panel** | The engine's vital signs: Manifold pressure, RPM, CHT, oil temp/press, fuel press, carb air temp (CAT), fuel quantity |
-| **3** | **Copilot Panel** | Suction (vacuum) gauge, hydraulic pressure gauges, de-ice pressure, right-seat instruments |
-| **4** | **Pedestal** | The whole orchestra: Props, throttles, mixtures, yellow supercharger blowers, carb heat, elevator/rudder/aileron trims, tailwheel lock |
-| **5** | **Under Pedestal** | Left & Right fuel tank selectors, fuel crossfeed valve, red parking brake knob |
-| **6** | **Overhead** | Master battery/cart, magnetos, white "PULL OFF" master ignition, starters, boosters, primers, fuel boost pumps, lights, avionics master |
-| **7** | **Sperry / GPS Console** | Either the 1930s **Sperry A-3 Gyro-Pilot** (Classic) or the **GNS 530/430 + KAP 140** (Retrofit) |
-| **8** | **Cowlings / Hyd. Pressure** | Cowl flap levers and main/brake hydraulic pressure gauges |
-| **9** | **Hydraulic Levers** | Landing gear lever, red floor safety latch, wing flap lever, **blue engine hydraulic pump selector**, and the manual hand pump |
-| **10** | **Cabin** | The passenger/cargo cabin (and an openable cockpit door) |
+Look at the Airspeed Indicator in front of your face. It does **not** read knots. It reads **statute Miles Per Hour (MPH)**—the same miles per hour on your car's speedometer (unless you specifically installed a third-party knots-gauge mod). Now, a nautical mile is 6,076 feet; a statute mile is 5,280 feet. That is a **15% difference**. If your brain is used to modern jets and you try to rotate at "80" thinking you're at 80 knots, you're actually only doing **69.5 knots**—right on the ragged edge of stalling and way below your single-engine control speed! Throughout our flight together, I'll always give you **`MPH (Knots)`** so you can read the painted dial straight off the panel without doing mental fractions while wrestling 2,400 horsepower.
 
 A few quick Duckworks cockpit quirks before we dive into the iron:
 - **No Fake "Easy" Buttons:** Duckworks ripped out Aeroplane Heaven's unrealistic overhead "Cold & Dark" and "Quick Start" cheat buttons and turned them into a real **Avionics Master** switch and a **Beacon Light** switch.
@@ -68,19 +52,19 @@ Most people climb into an airplane and immediately start flipping electrical swi
 
 Why? Because of a wonderful, slightly terrifying 1930s design choice.
 
-### The One-System Hydraulic Trick *(Views 5, 8, 9)*
+### The One-System Hydraulic Trick
 The DC-3 has **one single open-center hydraulic system**, pressurized to **650–850 PSI** by engine-driven pumps and regulated by an unloading valve. That one river of red hydraulic fluid does *all* the heavy lifting on the entire airplane: it hauls up the landing gear, pushes down the wing flaps, opens the cowl flaps, runs the windshield wipers, powers the Sperry Gyro-Pilot, and—here is the punchline—**it holds the parking brake.**
 
-Wait a minute! On your car, the parking brake is a steel cable with a ratchet. If your car sits in the driveway for six months, the cable still holds. On a DC-3, pulling out that red **Parking Brake** knob *(View 5)* while holding the toe brakes just closes a hydraulic check valve that traps pressurized oil from the **brake accumulator** inside the wheel brakes! If the airplane sat overnight and internal seals let that pressure bleed down to zero, your red knob is still sticking out, looking totally innocent—and you have **zero brakes**. The moment a 1,200-horsepower radial coughs to life, you are going straight through the hangar wall.
+Wait a minute! On your car, the parking brake is a steel cable with a ratchet. If your car sits in the driveway for six months, the cable still holds. On a DC-3, pulling out that red **Parking Brake** knob while holding the toe brakes just closes a hydraulic check valve that traps pressurized oil from the **brake accumulator** inside the wheel brakes! If the airplane sat overnight and internal seals let that pressure bleed down to zero, your red knob is still sticking out, looking totally innocent—and you have **zero brakes**. The moment a 1,200-horsepower radial coughs to life, you are going straight through the hangar wall.
 
-So look at the **Main Hydraulic Pressure** and **Brake Pressure** gauges *(View 8)* right now:
-1. **Parking Brake *(View 5)*:** Verify **SET** (pulled out).
-2. **Manual Hydraulic Hand Pump *(View 9)*:** If pressure is below **500–600 PSI**, reach down between the seats and pump that hand pump like you're drawing water from a well until the needles climb solidly into the green (**600–850 PSI**). You just gave yourself real brakes—and enough pressure to open the hydraulic cowl flaps!
-3. **Landing Gear Lever & Safety Latch *(View 9)*:** Verify the **Landing Gear Lever** is in **NEUTRAL** (or DOWN if following local SOP with latch down) and the red **Landing Gear Safety Latch** on the floor by your right hip is **DOWN / LOCKED**. Why is there a clunky red metal bar on the floor? Because there is no electronic squat switch on the gear handle! Without that physical iron bar blocking the lever (and engaging mechanical down-locks on the struts), a sleepy co-pilot reaching for the flaps could retract the wheels while you're sitting on the concrete.
-4. **Wing Flap Lever *(View 9)*:** Verify **NEUTRAL** (flaps UP). Remember this rule for the whole flight: the gear and flap handles are *selector valves*, not position switches. Once the gear or flaps finish moving, you **must** return the handle to **NEUTRAL**—otherwise you either dead-head the pump against the end-stops or bypass fluid straight back to the reservoir and bleed away your brake pressure.
-5. **The Magic Blue Lever *(View 9)*:** Spot the **Engine Hydraulic Pump Selector** (blue lever behind and to the right of the pedestal). Make sure you know where it is—we'll push it **FORWARD** after start. (In Duckworks, if you forget this blue lever, neither the Sperry nor the Retrofit autopilot will engage!)
+So look at the **Main Hydraulic Pressure** and **Brake Pressure** gauges right now:
+1. **Parking Brake:** Verify **SET** (pulled out).
+2. **Manual Hydraulic Hand Pump:** If pressure is below **500–600 PSI**, reach down between the seats and pump that hand pump like you're drawing water from a well until the needles climb solidly into the green (**600–850 PSI**). You just gave yourself real brakes—and enough pressure to open the hydraulic cowl flaps!
+3. **Landing Gear Lever & Safety Latch:** Verify the **Landing Gear Lever** is in **NEUTRAL** (or DOWN if following local SOP with latch down) and the red **Landing Gear Safety Latch** on the floor by your right hip is **DOWN / LOCKED**. Why is there a clunky red metal bar on the floor? Because there is no electronic squat switch on the gear handle! Without that physical iron bar blocking the lever (and engaging mechanical down-locks on the struts), a sleepy co-pilot reaching for the flaps could retract the wheels while you're sitting on the concrete.
+4. **Wing Flap Lever:** Verify **NEUTRAL** (flaps UP). Remember this rule for the whole flight: the gear and flap handles are *selector valves*, not position switches. Once the gear or flaps finish moving, you **must** return the handle to **NEUTRAL**—otherwise you either dead-head the pump against the end-stops or bypass fluid straight back to the reservoir and bleed away your brake pressure.
+5. **The Magic Blue Lever:** Spot the **Engine Hydraulic Pump Selector** (blue lever behind and to the right of the pedestal). Make sure you know where it is—we'll push it **FORWARD** after start. (In Duckworks, if you forget this blue lever, neither the Sperry nor the Retrofit autopilot will engage!)
 
-### Setting the Mechanical Stage *(Views 4 & 5)*
+### Setting the Mechanical Stage
 Now let's set the levers on the pedestal and ask *why* each one goes where it goes:
 - **Control Gust Locks:** Removed, yoke and rudder free.
 - **Throttles (center):** **CLOSED** for now; we'll crack them **½ inch (~10–15%)** when ready to start.
@@ -89,13 +73,13 @@ Now let's set the levers on the pedestal and ask *why* each one goes where it go
 - **Supercharger / Blower Levers (yellow):** **LOW BLOWER** (check the tooltip reads **LOW**).
   - *Wait—what is a "blower"?* Bolted to the back of each engine is a gear-driven centrifugal air compressor—a spinning impeller wheel that slings incoming air-fuel mixture outward at tremendous speed to cram more air molecules into the cylinders when the outside atmosphere gets thin. The yellow lever controls a hydraulic two-speed clutch: **LOW** spins the impeller at **~7.15 times** crankshaft speed; **HIGH** spins it at **~10 times** crankshaft speed. Down here at sea level, the air is already thick and heavy. Putting it in HIGH on the ground wastes **50–80 horsepower** just churning the gear train, adds cranking drag, and compresses already-dense air so violently that the intake charge gets furnace-hot—causing overboosting and piston-melting **detonation** the second you advance the throttle. Leave them in **LOW**!
 - **Carburetor Heat (small levers behind mixtures):** **COLD** (full forward), locked.
-- **Cowl Flaps *(View 8)*:** **OPEN** (full open).
+- **Cowl Flaps:** **OPEN** (full open).
   - *Why?* Because these engines have **no radiator, no water jacket, and no electric fan**. They are 100% air-cooled. Think about how air cools a radial engine: air enters the round nose of the cowling at high pressure, squeezes through tight sheet-metal baffles around fourteen finned cylinders—including the **rear row of seven cylinders**, which are hiding in the hot wake of the front seven!—and escapes out the back ring of hinged metal doors called **cowl flaps**. While parked or taxiing, you have *zero* forward ram air—only sluggish prop wash near the blade roots. Opening the cowl flaps drops the exit pressure and lets heat escape; leaving them shut turns the cowling into a Dutch oven. *(And notice how our hand-pumping in Step 1 made opening those hydraulic cowl flaps possible!)*
-- **Tailwheel Lock *(View 4)*:** **UNLOCKED** (free-castering 360° so we can turn out of our parking spot).
-- **Fuel Tank Selectors *(View 5)*:** **LEFT MAIN** for the left engine, **RIGHT MAIN** for the right engine, **Fuel Crossfeed OFF**.
+- **Tailwheel Lock:** **UNLOCKED** (free-castering 360° so we can turn out of our parking spot).
+- **Fuel Tank Selectors:** **LEFT MAIN** for the left engine, **RIGHT MAIN** for the right engine, **Fuel Crossfeed OFF**.
   - *How the tanks work:* Inside the thick center wing section directly beneath the cabin floor sit four welded aluminum tanks holding **804 US gallons** total: **Left Main (202 gal)**, **Right Main (202 gal)**, **Left Aux (200 gal)**, and **Right Aux (200 gal)**. There is no fuel transfer pump between them; instead, each engine's selector valve chooses which tank to drink from, and a crossfeed valve lets one engine's pump feed both engines in an emergency. Why always start, take off, and land on the **MAINS**? They sit closest to the center of gravity, carry the primary level sensors, and have baffled sumps shaped so the fuel pickup won't suck a gulp of air when you pitch nose-high on takeoff. Aux tanks are strictly for straight-and-level cruise.
 
-### Now—And Only Now—Wake Up the Electrons *(View 6)*
+### Now—And Only Now—Wake Up the Electrons
 Look up at the overhead panel:
 1. **Left & Right Magneto Switches:** **OFF**.
 2. **Master Ignition ("PULL OFF" white knob between the mag switches):** Pulled **OUT (OFF)**.
@@ -104,7 +88,7 @@ Look up at the overhead panel:
 4. **Avionics Master:** **OFF** and **Inverter:** **OFF**. (Back in 1936, starter voltage spikes would fry delicate vacuum-tube radios; today they'll still upset your Retrofit avionics.)
 5. **Battery / Ground Power Selector (3-way switch, upper right overhead):** Choose **BATTERY CART** (external power) if you're at a ramp, or **SHIP BATTERY** if you're out on a dirt strip in Alaska. Starting two giant radials pulls hundreds of amps; using a ground cart saves your two onboard 12-volt batteries (wired in series for 24V) for an actual in-flight emergency.
 6. **Master Battery Switch:** **ON**.
-7. **Check Fuel Quantities *(View 2)*:** Turn the 4-way **Fuel Quantity Selector** through all four tanks (L Main, R Main, L Aux, R Aux) so you know what's actually in the wings.
+7. **Check Fuel Quantities:** Turn the 4-way **Fuel Quantity Selector** through all four tanks (L Main, R Main, L Aux, R Aux) so you know what's actually in the wings.
 8. **Warning Bulbs:** Verify the **Low Oil Pressure** and **Low Fuel Pressure** warning lights glow bright—that's your bulb test!
 9. **Beacon Light:** **ON** (fair warning to everyone on the ramp that big metal blades are about to move).
 
@@ -131,16 +115,16 @@ You don't just "turn a key" on an R-1830. Four physical problems have to be solv
 ### Start Engine #2 (Right) FIRST, Then Engine #1 (Left)
 *Why Right first?* Because the main passenger and cargo door is on the **left** side of the airplane. Spinning up #2 first keeps the screaming propeller and blast away from anyone finishing up at the cabin door, *and* gets the right engine's hydraulic pump stabilizing brake pressure right away.
 
-Let's wake up **Engine #2 (Right)** *(Views 6, 4, 2)*:
+Let's wake up **Engine #2 (Right)**:
 1. **Master Ignition ("PULL OFF" knob):** Push **IN (ON)**.
-2. **Right Fuel Boost Pump *(View 6)*:** **ON**. Watch the **Fuel Pressure Gauge *(View 2)*** climb to **14–16 PSI** and the Right Low Fuel Pressure light wink out.
-3. **Right Pedestal Check *(View 4)*:** Throttle cracked **~½ inch (10–15%)**, Prop **FULL FORWARD**, Mixture **IDLE CUT-OFF**.
+2. **Right Fuel Boost Pump:** **ON**. Watch the **Fuel Pressure Gauge** climb to **14–16 PSI** and the Right Low Fuel Pressure light wink out.
+3. **Right Pedestal Check:** Throttle cracked **~½ inch (10–15%)**, Prop **FULL FORWARD**, Mixture **IDLE CUT-OFF**.
 4. **Look Out the Right Window:** *"Clear Right!"*
-5. **Pre-Prime *(View 6)*:** Click and **HOLD** the momentary **Right Primer** switch for **3–5 seconds** (make it **6–8 seconds** if it's near freezing outside—the clickspot is small and spring-loaded, so hold it down!).
-6. **Energize & Crank *(View 6)*:** Engage the **Right Starter (Energize / Start)** for **~3–5 seconds** (let that brass flywheel whine!) or engage **Mesh**, and count **6 to 9 blades** turning lazily past the cowling with **Magnetos still OFF**.
-7. **Fire It Up *(View 6)*:** Flip **Right Magneto** to **BOTH**, engage **Right Ignition Booster** (if separate), and **click-and-hold the Right Primer** while cranking until the engine barks, coughs a glorious blue-white cloud of burned residual oil out the exhaust collector ring, and catches!
-8. **Mixture Forward *(View 4)*:** The *instant* it catches, slide the **Right Mixture Lever** smoothly up to **AUTO-RICH**—that's the third detent from the bottom (*Idle Cut-Off → Auto-Lean → Auto-Rich → Full Rich*). Release the primer and confirm the starter returns to OFF.
-9. **Catch the RPM & Watch the Oil *(View 2)*:**
+5. **Pre-Prime:** Click and **HOLD** the momentary **Right Primer** switch for **3–5 seconds** (make it **6–8 seconds** if it's near freezing outside—the clickspot is small and spring-loaded, so hold it down!).
+6. **Energize & Crank:** Engage the **Right Starter (Energize / Start)** for **~3–5 seconds** (let that brass flywheel whine!) or engage **Mesh**, and count **6 to 9 blades** turning lazily past the cowling with **Magnetos still OFF**.
+7. **Fire It Up:** Flip **Right Magneto** to **BOTH**, engage **Right Ignition Booster** (if separate), and **click-and-hold the Right Primer** while cranking until the engine barks, coughs a glorious blue-white cloud of burned residual oil out the exhaust collector ring, and catches!
+8. **Mixture Forward:** The *instant* it catches, slide the **Right Mixture Lever** smoothly up to **AUTO-RICH**—that's the third detent from the bottom (*Idle Cut-Off → Auto-Lean → Auto-Rich → Full Rich*). Release the primer and confirm the starter returns to OFF.
+9. **Catch the RPM & Watch the Oil:**
    - Immediately pull the throttle to hold **800–1,000 RPM**. **Never** let a cold radial rev above 1,000 RPM! Thick, cold oil behaves like molasses; revving it spikes pressure past **100 PSI** and can literally burst the thin copper tubes inside the oil cooler core.
    - Watch **Oil Pressure**: it must climb into **50–90 PSI** (warm normal is **75–85 PSI**) within **30 seconds**. If the needle doesn't budge in 30 seconds, pull Mixture back to IDLE CUT-OFF immediately!
    - Switch **Right Fuel Boost Pump OFF** and confirm the engine-driven mechanical fuel pump holds **14–16 PSI** all by itself.
@@ -156,20 +140,20 @@ Now repeat the exact same dance for **Engine #1 (Left)**: Left Boost Pump ON (14
 
 Both Twin Wasps are chugging happily at a throaty **1,000 RPM**. Don't rush! A radial engine is a symphony of dissimilar metals—aluminum heads, steel barrels, bronze bushings, magnesium cases—and every part needs time to expand into its proper running clearances.
 
-### Electrical & Systems Hand-Off *(Views 2, 3, 6, 9)*
-1. **Generators & Battery Cart *(View 6)*:** On the DC-3, the engine-driven DC generators don't spin fast enough to produce more than 24 volts and close their reverse-current relays ("cut in") until roughly **1,200–1,400 RPM**. Once oil pressure is solid, briefly nudge RPM to ~1,200–1,400, check the **Ammeters**, and flip the **Battery / Ground Power Selector** from **BATTERY CART** to **SHIP BATTERY** so the engines are now charging your onboard batteries.
-2. **Inverter ON**, then **Avionics Master ON** *(View 6)*. Now dial in your radios, transponder (`STBY`), VOR/ADF, or GNS 530/430.
-3. **Vacuum / Suction Gauge *(View 3)*:** Check **4.0–5.0" Hg** (minimum 3.75" Hg). Air-driven vacuum pumps on the engines spin your Attitude Indicator, Directional Gyro, and the classic Sperry Gyro-Pilot.
-4. **Hydraulic Pressure *(View 3 / 8)*:** Confirm **650–850 PSI** steady.
-5. **PUSH THE BLUE LEVER FORWARD *(View 9)*:** Seat the **Blue Engine Hydraulic Pump Selector** firmly **FORWARD**. Do it now while you're sitting still, and your autopilot will thank you at cruise!
-6. **Warm-Up Patience *(View 2)*:** Let her idle cleanly at **1,000 RPM** with **Cowl Flaps FULL OPEN** until:
+### Electrical & Systems Hand-Off
+1. **Generators & Battery Cart:** On the DC-3, the engine-driven DC generators don't spin fast enough to produce more than 24 volts and close their reverse-current relays ("cut in") until roughly **1,200–1,400 RPM**. Once oil pressure is solid, briefly nudge RPM to ~1,200–1,400, check the **Ammeters**, and flip the **Battery / Ground Power Selector** from **BATTERY CART** to **SHIP BATTERY** so the engines are now charging your onboard batteries.
+2. **Inverter ON**, then **Avionics Master ON**. Now dial in your radios, transponder (`STBY`), VOR/ADF, or GNS 530/430.
+3. **Vacuum / Suction Gauge:** Check **4.0–5.0" Hg** (minimum 3.75" Hg). Air-driven vacuum pumps on the engines spin your Attitude Indicator, Directional Gyro, and the classic Sperry Gyro-Pilot.
+4. **Hydraulic Pressure:** Confirm **650–850 PSI** steady.
+5. **PUSH THE BLUE LEVER FORWARD:** Seat the **Blue Engine Hydraulic Pump Selector** firmly **FORWARD**. Do it now while you're sitting still, and your autopilot will thank you at cruise!
+6. **Warm-Up Patience:** Let her idle cleanly at **1,000 RPM** with **Cowl Flaps FULL OPEN** until:
    - **Oil Temperature ≥ 40°C** (green arc)
    - **Cylinder Head Temperature (CHT) ≥ 100°C**
    - *Why 1,000 RPM and not 600?* Below 800 RPM, splash lubrication slows to a trickle and those upside-down bottom spark plugs quickly foul with oil, carbon, and tetraethyl lead. At 1,000 RPM, the plugs stay hot enough to burn clean.
-7. **Instruments & Lights *(Views 1 & 6)*:** Set your **Altimeter** (QNH), uncage and align the **Directional Gyro** with the magnetic whiskey compass, switch **Nav Lights** (as needed) and **Taxi / Passing Light ON**.
+7. **Instruments & Lights:** Set your **Altimeter** (QNH), uncage and align the **Directional Gyro** with the magnetic whiskey compass, switch **Nav Lights** (as needed) and **Taxi / Passing Light ON**.
 
 ### The Physics of Taxiing a 25,000-Pound Taildragger
-Release the **Parking Brake *(View 5)*** (push the red knob in while tapping toe brakes), confirm **Tailwheel UNLOCKED *(View 4)***, and nudge the throttles forward.
+Release the **Parking Brake** (push the red knob in while tapping toe brakes), confirm **Tailwheel UNLOCKED**, and nudge the throttles forward.
 
 Notice two things right away. First, **you can't see straight ahead**—the big nose blocks the taxiway! So you roll at a brisk walk and weave in gentle **S-turns**, peeking out left, then right, like a sailor scanning for reefs. Second, **your rudder pedals barely do anything at taxi speed** because there's almost no airflow over the tail and the tailwheel is free-castering 360° like a shopping-cart wheel.
 
@@ -181,7 +165,7 @@ How do you steer? **With asymmetrical thrust!** Remember the engines sit way out
 
 Pull into the run-up bay **nose into the wind** (free cooling air across those 28 cylinder heads!), straighten the tailwheel, set the **Parking Brake**, and **hold the yoke FULL AFT** so the tail stays glued to the concrete when we add power.
 
-1. **Temperatures First *(View 2)*:** Confirm **Oil Temp ≥ 40°C** and **CHT 100–200°C**.
+1. **Temperatures First:** Confirm **Oil Temp ≥ 40°C** and **CHT 100–200°C**.
 2. **Exercise the Hamilton Standard Hydromatic Props (One Engine at a Time):**
    - Bring Left throttle to **1,500–1,600 RPM**.
    - Pull the **Left Prop Lever** aft until RPM drops by **~300 RPM**, then push it **FULL FORWARD**. Repeat **2–3 times**. Watch **Oil Pressure** dip and recover, and **Manifold Pressure** nudge upward as the blades bite deeper air. Repeat on the **Right Engine**.
@@ -190,31 +174,31 @@ Pull into the run-up bay **nose into the wind** (free cooling air across those 2
    - Advance one throttle to **~30" Hg** (roughly **1,700–2,000 RPM**). Why ~30 inches? Because at sea-level ambient pressure, the supercharger isn't heavily compressing or choking the intake—it's a clean, repeatable neutral baseline.
    - Switch **Magneto: BOTH → LEFT** (watch for a clean **≤ 75–100 RPM** drop, typically 40–65 RPM) → **BOTH → RIGHT** → **BOTH**. Repeat for the other engine.
    - *Think about what you're checking:* Each cylinder has **two spark plugs** driven by two independent magnetos—not just for redundancy, but because lighting the fuel-air charge from *both* sides of a 5.5-inch-wide combustion chamber at once cuts flame-travel time in half! Turning off one magneto makes combustion slightly slower, so RPM naturally dips ~50 RPM. No drop at all? That's actually *bad*—it means a magneto switch wire is broken ("hot mag")! Too big a drop or rough shaking? Fouled bottom plug!
-4. **Carburetor Heat Check *(Views 2 & 4)*:** At **1,500–1,700 RPM**, pull each **Carb Heat** lever to **HOT**. Hot air is less dense, so Manifold Pressure / RPM dips slightly while **Carburetor Air Temperature (CAT)** climbs on the gauge. Return to **COLD** and lock.
+4. **Carburetor Heat Check:** At **1,500–1,700 RPM**, pull each **Carb Heat** lever to **HOT**. Hot air is less dense, so Manifold Pressure / RPM dips slightly while **Carburetor Air Temperature (CAT)** climbs on the gauge. Return to **COLD** and lock.
 5. **Supercharger (Blower) Check *(Optional — High-Altitude Flights > 10,000 ft)*:** At **1,700 RPM** (with **≥ 45 PSI oil pressure** to drive the hydraulic clutch), briefly shift **Blower → HIGH**, confirm a tiny oil-pressure dip and MP rise, then put it straight back to **LOW BLOWER**.
 6. **Idle Check:** Pull back to **800–1,000 RPM** and confirm both engines purr evenly without stumbling.
 
-### Before Takeoff — Every Lever Has a Reason *(Views 1, 4, 5, 6, 8, 9)*
+### Before Takeoff — Every Lever Has a Reason
 - **Flight Controls:** Full, free, and moving the right direction.
-- **Trims *(View 4)*:**
+- **Trims:**
   - **Elevator Trim:** **0° to 1° Nose Down** (slightly forward of neutral—leave it neutral or aft in Duckworks and the nose will leap skyward the second you unstick!).
   - **Rudder Trim:** **2°–3° Right (Nose Right)** to counter the left-turning swirl of propeller slipstream and P-factor.
   - **Aileron Trim:** **0° (Neutral)**.
-- **Fuel Selectors *(View 5)*:** **LEFT MAIN / RIGHT MAIN**, Crossfeed **OFF**.
-- **Fuel Boost Pumps *(View 6)*:** **ON** (Left & Right—mandatory below 1,000 ft AGL so a mechanical fuel pump hiccup at liftoff doesn't instantly silence 1,200 horsepower!).
-- **Mixtures *(View 4)*:** **AUTO-RICH**.
+- **Fuel Selectors:** **LEFT MAIN / RIGHT MAIN**, Crossfeed **OFF**.
+- **Fuel Boost Pumps:** **ON** (Left & Right—mandatory below 1,000 ft AGL so a mechanical fuel pump hiccup at liftoff doesn't instantly silence 1,200 horsepower!).
+- **Mixtures:** **AUTO-RICH**.
   - *Auto-Rich vs. Full Rich:* Inside the Stromberg injection carburetor is a clever sealed metal accordion—an **aneroid bellows**—that feels outside air density and automatically meters the exact rich fuel ratio needed to keep cylinder heads cool and detonation-free at 48" Hg. **FULL RICH (Emergency)** bypasses that bellows and dumps extra raw fuel—save it for emergencies (bellows failure or single-engine maximum effort).
 - **Propellers:** **FULL FORWARD** (2,700 RPM). **Blowers:** **LOW**. **Carb Heat:** **COLD & LOCKED**.
-- **Cowl Flaps *(View 8)*:** **TRAIL** (halfway streamlined—reduces drag and prevents tail buffet while keeping CHT below 232°C; use **OPEN** only on scorching > 30°C days).
-- **Wing Flaps *(View 9)*:** **UP (0°)**, handle **NEUTRAL**. The DC-3's huge under-wing split flaps are basically barn-door airbrakes—tons of drag, very little lift. You almost never take off with flaps (quarter flaps / 10°–20° is strictly for desperate short mud strips).
-- **Hydraulics *(Views 8 & 9)*:** **650–850 PSI**, **Blue Pump Lever FORWARD**, **Gear Safety Latch DOWN**.
-- **Lights & Transponder *(View 6)*:** **Landing Lights ON**, **Pitot Heat ON** (if clouds or OAT < 10°C), **Transponder ALT**.
+- **Cowl Flaps:** **TRAIL** (halfway streamlined—reduces drag and prevents tail buffet while keeping CHT below 232°C; use **OPEN** only on scorching > 30°C days).
+- **Wing Flaps:** **UP (0°)**, handle **NEUTRAL**. The DC-3's huge under-wing split flaps are basically barn-door airbrakes—tons of drag, very little lift. You almost never take off with flaps (quarter flaps / 10°–20° is strictly for desperate short mud strips).
+- **Hydraulics:** **650–850 PSI**, **Blue Pump Lever FORWARD**, **Gear Safety Latch DOWN**.
+- **Lights & Transponder:** **Landing Lights ON**, **Pitot Heat ON** (if clouds or OAT < 10°C), **Transponder ALT**.
 
 ---
 
 ## Chapter 5: The Takeoff — Why Pushing a Shopping Cart Backwards Demands Respect
 
-Now roll out onto the runway centerline—**and roll straight ahead 10 to 15 feet** so that free-castering tailwheel trails dead straight behind the tail. Now engage the **Tailwheel Lock *(View 4)*** so the steel pin drops home.
+Now roll out onto the runway centerline—**and roll straight ahead 10 to 15 feet** so that free-castering tailwheel trails dead straight behind the tail. Now engage the **Tailwheel Lock** so the steel pin drops home.
 
 Stop for five seconds and think about *why* taildraggers ground-loop. It is pure freshman mechanics!
 
@@ -245,7 +229,7 @@ Why? Imagine driving a manual-shift pickup truck up a steep hill in 5th gear and
 > Speaking of how ridiculously much lift that 987-square-foot wing produces: in April 1942, just days after Colonel Jimmy Doolittle led sixteen B-25 bombers in the famous raid on Tokyo and bailed out over China, he reached the jungle airstrip at Myitkyina, Burma, with Japanese troops closing in fast. A China National Aviation Corporation (CNAC) captain named **Moon Chin** landed his C-53/DC-3 to evacuate refugees. They tore out the seats and packed roughly **75 to 80 terrified people**—men, women, children, plus Doolittle himself—into a cabin built for twenty-one, standing shoulder to shoulder like a subway car! Moon Chin pushed both Twin Wasps to the firewall, held her rolling down the dirt until she flew, and lifted the whole impossible human load over the mountains to Calcutta, India—without even realizing until they landed that the exhausted, skinny colonel wedged inside was Jimmy Doolittle!
 
 ### Clean Up & METO Power Transition
-1. **Positive Rate — Gear UP *(View 9)*:**
+1. **Positive Rate — Gear UP:**
    - First, **tap the toe brakes once**! Why? Those big spinning main tires are heavy gyroscopes; braking stops them before you haul them up into the nacelles so they don't rub or vibrate inside the wheel wells.
    - Pull the **Gear Safety Latch UP (Unlocked)** and move the **Landing Gear Lever UP**.
    - As the struts fold forward, remember our curiosity from the tarmac: **the rubber tires still protrude ~10–12 inches below the nacelles!** Douglas did that deliberately—saving the weight and complexity of hydraulic gear doors *and* creating built-in belly-landing insurance. If hydraulics failed, a DC-3 could land wheels-up right onto those protruding tires, roll to a stop with minimal belly damage, get jacked up, swap props, and fly again the next morning!
@@ -267,7 +251,7 @@ Why? Imagine driving a manual-shift pickup truck up a steep hill in 5th gear and
 As we climb up through the atmosphere, the air gets thinner exponentially. Every 1,000–2,000 feet, watch your Manifold Pressure needles sag below 36" Hg; gently nudge the throttles forward to keep feeding the Twin Wasps their 36 inches. Keep **CHT** in the **150–205°C** happy place and **Oil Temp** at **60–85°C** (max **100°C**).
 
 ### The Surprising Physics of Ice on a Warm Summer Day
-Keep one eye on the **Carburetor Air Temperature (CAT)** gauge *(View 2)*. If you're flying through clouds or humid air and CAT sits between **-5°C and +15°C**, you are right in the **carburetor icing trap**—even if it's a lovely 20°C (68°F) afternoon outside!
+Keep one eye on the **Carburetor Air Temperature (CAT)** gauge. If you're flying through clouds or humid air and CAT sits between **-5°C and +15°C**, you are right in the **carburetor icing trap**—even if it's a lovely 20°C (68°F) afternoon outside!
 
 *Wait—how can you make ice when it's 68 degrees outside?!* Two separate cooling effects gang up inside the carburetor throat:
 1. **Venturi Expansion:** Air accelerates through the narrowed carburetor throat; pressure drops, and expanding gas cools adiabatically.
@@ -281,7 +265,7 @@ Around **7,500–9,500 ft MSL** (depending on outside temperature), your throttl
 Now, remember the DC-3 cabin is **unpressurized**, so real crews usually cruise comfortably at **6,000–10,000 ft MSL** (above 10,000–12,500 ft, everyone needs oxygen masks—and above **10,000 ft**, turn your **Fuel Boost Pumps ON** so lower atmospheric pressure doesn't let gasoline boil into vapor lock inside the fuel lines!). If you *are* climbing above 9,000–10,000 ft—say, crossing the Rockies or flying over "The Hump" in the Himalayas—here is how you shift into **HIGH BLOWER (~10:1)** without blowing the cylinders off:
 1. Verify **Mixtures** are in **AUTO-RICH**.
 2. **Pull Throttles BACK 4–6" Hg first!** (Shifting into high gear at wide-open throttle causes an instant, violent boost spike!)
-3. Slide the yellow **Supercharger Levers *(View 4)*** smoothly to **HIGH BLOWER**.
+3. Slide the yellow **Supercharger Levers** smoothly to **HIGH BLOWER**.
 4. Smoothly bring throttles back up to desired power (max **36" Hg** climb / **30" Hg** cruise).
 5. *Before descending below 8,000–9,000 ft:* Retard throttles again and shift **back to LOW BLOWER**!
 
@@ -292,12 +276,12 @@ Don't chop the power the instant the altimeter hits your cruise altitude—this 
    - **Normal Cruise:** **30" Hg / 2,050 RPM** → **165–175 MPH (145–152 kt)**.
    - **Long-Range Economy Cruise:** **26–28" Hg / 1,800–1,950 RPM** → **150–160 MPH (130–140 kt)**.
    - Sync the props until that acoustic beat vanishes.
-   - Pull **Mixtures *(View 4)*** back one detent from **AUTO-RICH → AUTO-LEAN**. Inside the Stromberg carburetor, the metering valve trims fuel flow by ~15–20% while the barometric bellows keeps compensating for altitude—dropping total fuel burn from ~120 GPH in the climb down to a thrifty **~85–95 GPH** (~7.5–8 hours of endurance!).
-3. **Cowl Flaps *(View 8)*:** **CLOSED** (or **TRAIL** if hot air keeps CHT above 180°C). Closing those trailing doors streamlines the nacelles and gifts you an extra **5–8 MPH** for free!
-4. **Burn the Aux Tanks First *(View 5)*:** Once settled in level cruise, switch **Boost Pumps ON** momentarily, rotate both selectors to **LEFT AUX / RIGHT AUX**, verify steady **14–16 PSI**, and turn **Boost Pumps OFF** (unless above 10,000 ft). Burn the Aux tanks down first (leaving a 15–20 gallon safety buffer so you never suck air), then switch back to **MAINS** well before descent.
+   - Pull **Mixtures** back one detent from **AUTO-RICH → AUTO-LEAN**. Inside the Stromberg carburetor, the metering valve trims fuel flow by ~15–20% while the barometric bellows keeps compensating for altitude—dropping total fuel burn from ~120 GPH in the climb down to a thrifty **~85–95 GPH** (~7.5–8 hours of endurance!).
+3. **Cowl Flaps:** **CLOSED** (or **TRAIL** if hot air keeps CHT above 180°C). Closing those trailing doors streamlines the nacelles and gifts you an extra **5–8 MPH** for free!
+4. **Burn the Aux Tanks First:** Once settled in level cruise, switch **Boost Pumps ON** momentarily, rotate both selectors to **LEFT AUX / RIGHT AUX**, verify steady **14–16 PSI**, and turn **Boost Pumps OFF** (unless above 10,000 ft). Burn the Aux tanks down first (leaving a 15–20 gallon safety buffer so you never suck air), then switch back to **MAINS** well before descent.
 
-### The 1930s Robot Pilot: Sperry A-3 (and the Retrofit KAP 140) *(Views 7 & 9)*
-> **Duckworks Rule #1 for Autopilot:** Check that the **Blue Hydraulic Pump Selector *(View 9)*** is **FORWARD**! Without hydraulic pressure routed to the servo circuit, *neither* autopilot will stay engaged.
+### The 1930s Robot Pilot: Sperry A-3 (and the Retrofit KAP 140)
+> **Duckworks Rule #1 for Autopilot:** Check that the **Blue Hydraulic Pump Selector** is **FORWARD**! Without hydraulic pressure routed to the servo circuit, *neither* autopilot will stay engaged.
 
 If you are flying the **Classic Cockpit**, pause and marvel at the **Sperry A-3 Gyro-Pilot**. There isn't a microchip, a transistor, or even a circuit board inside it! It is a direct descendant of Lawrence Sperry's jaw-dropping 1914 demonstration over the Seine in Paris, where he flew past stunned judges with *both hands raised in the air* while his mechanic walked out onto the wing and the gyroscopes held the biplane dead level!
 
@@ -330,8 +314,8 @@ So live by the **Anti-Backloading Rule**:
 
 ### Step-by-Step Descent (Start 25–35 Miles Out!)
 Plan a graceful **500–700 FPM** descent (~3 nautical miles per 1,000 feet to lose, plus ~5 nm to bleed off speed):
-1. **Fuel Selectors *(View 5)*:** Back to **LEFT MAIN / RIGHT MAIN**! Never descend or land on Aux tanks.
-2. **Carburetor Heat *(View 4)*:** Throttling back cools the engine and *spikes* carb icing risk. Watch CAT and add Carb Heat as needed to hold **+15°C to +25°C**.
+1. **Fuel Selectors:** Back to **LEFT MAIN / RIGHT MAIN**! Never descend or land on Aux tanks.
+2. **Carburetor Heat:** Throttling back cools the engine and *spikes* carb icing risk. Watch CAT and add Carb Heat as needed to hold **+15°C to +25°C**.
 3. **Gentle Power Reduction:** Ease Throttles back **no more than 2–3" Hg every 1–2 minutes**, down to **~22–25" Hg** at **1,900–2,050 RPM**. Keep **Cowl Flaps CLOSED** so the cylinders stay warm (**CHT > 120–150°C**). Fly **150–160 MPH (130–140 kt)** down at 500–700 FPM.
 4. **Passing 8,000–9,000 ft MSL:** If you used **HIGH BLOWER**, retard throttles slightly and shift back to **LOW BLOWER**. Turn Boost Pumps OFF (if they were ON above 10k) until entering the pattern. Around **5,000 ft AGL** (or entering the terminal area), nudge **Mixtures** from **AUTO-LEAN → AUTO-RICH** so you're ready for an instant go-around.
 
@@ -339,7 +323,7 @@ Plan a graceful **500–700 FPM** descent (~3 nautical miles per 1,000 feet to l
 The DC-3 is surprisingly slippery when clean; begin slowing **8–10 miles out**. Every stage has a clean rhythm:
 
 | Where You Are | Target Speed: **MPH (Knots)** | Power & Props | Configuration |
-| :--- | :--- | :--- | :--- |
+|:--- |:--- |:--- |:--- |
 | **Downwind / Initial** | **120–125 MPH (105–110 kt)** | ~20–22" Hg / **2,050 RPM** | Gear UP, Flaps UP, Cowl Flaps **TRAIL**, Mixtures **AUTO-RICH**, Boost Pumps **ON** |
 | **Abeam Threshold / OM** | **110–115 MPH (95–100 kt)** | ~18–20" Hg / **2,050 RPM** | **Gear DOWN** (Green light, 850 PSI, Lever **NEUTRAL**, **Safety Latch DOWN!**), Flaps **¼ (10–15°)** |
 | **Base Turn** | **100–105 MPH (87–91 kt)** | ~17–19" Hg / **2,050 RPM** | Flaps **½ (20–25°)** *(max 112 MPH / 97 kt for full flaps)* |
@@ -352,7 +336,7 @@ The DC-3 is surprisingly slippery when clean; begin slowing **8–10 miles out**
 2. **Return Gear & Flap Handles to NEUTRAL** after every movement, and drop the **Gear Safety Latch DOWN** once the green gear-down light comes on (extend gear below **140 MPH / 120 kt** for strut longevity; ignore the gear horn cancel button—verify the gear is actually down!).
 3. **Cowl Flaps TRAIL, Never Full Open on Approach:** Wide-open cowl flaps throw turbulent wakes straight back onto the horizontal tail, making the elevator buffet right when you want velvet precision.
 4. **Wait to Push Props Forward Until Short Final (< 90 MPH):** Pushing props to 2,700 RPM back at 110 MPH acts like throwing out a parachute—and immediately violates the Anti-Backloading Rule! Wait until ~300–500 ft AGL when throttles are almost closed and speed is under 90 MPH, *then* push Props Full Forward and Carb Heat COLD so full go-around power is sitting right under your palm.
-5. **LOCK THE TAILWHEEL *(View 4)*** before touching down! Don't wake up that backwards shopping cart at 70 MPH!
+5. **LOCK THE TAILWHEEL** before touching down! Don't wake up that backwards shopping cart at 70 MPH!
 
 ---
 
@@ -385,13 +369,13 @@ Clear the runway, unlock the **Tailwheel**, retract **Wing Flaps UP → NEUTRAL*
 Roll straight into your parking spot, verify brake hydraulic pressure **≥ 500 PSI**, set the **Parking Brake** (lock tailwheel if windy), and give the old girl one final act of respect:
 
 1. **The Thermal Cool-Down (2–3 Minutes at 800–1,000 RPM):** Wait until **CHT drops below 150°C** and **Oil Temp stabilizes**. Shutting off airflow and oil circulation to scorching-hot radials triggers **heat soak**—boiling gasoline inside the carburetors (making hot restarts miserable) and baking oil into hard carbon sludge inside the valve guides.
-2. **Load Shedding *(View 6)*:** **Avionics Master OFF**, **Inverter OFF**, exterior/interior lights **OFF** (keep the **Beacon ON** until the blades stop!).
+2. **Load Shedding:** **Avionics Master OFF**, **Inverter OFF**, exterior/interior lights **OFF** (keep the **Beacon ON** until the blades stop!).
 3. **Shutdown Engine #1 (Left) First — The Two-For-One Diagnostic Test:**
    - Pull **Left Mixture** smoothly to **IDLE CUT-OFF**.
    - *Mechanic's Secret #1:* Watch the Left tachometer as the engine dies—you should see a tiny **10–25 RPM bump** right before it quits! That little kick proves your idle mixture is slightly rich (healthy) rather than dangerously lean.
    - *Mechanic's Secret #2:* Confirm the Left Low Oil & Low Fuel warning lights glow bright, *and* glance at the **Hydraulic Pressure gauge**: with #1 dead and #2 still idling, hydraulic pressure should stay solidly at **650–850 PSI**—proving your Right engine's hydraulic pump is pulling its weight!
 4. **Shutdown Engine #2 (Right):** Pull **Right Mixture** to **IDLE CUT-OFF**. Wait until **both propellers come to a complete, silent standstill**, then flip **Left & Right Magnetos OFF** and pull the big white overhead **Master Ignition ("PULL OFF")** knob **OUT** so tomorrow morning's mechanic can see through the glass that the blades are safe.
-5. **Put Her to Bed *(Views 4, 5, 6, 8, 9)*:**
+5. **Put Her to Bed:**
    - **Fuel Selectors:** **OFF** (Left & Right).
    - **Cowl Flaps:** **CLOSED** (keeps rain, blowing dust, and sparrows looking for a warm nest out of your 28 cylinders overnight—just remember to hand-pump and open them again tomorrow!).
    - **Blue Hydraulic Selector:** Neutral/Aft as desired.
@@ -406,7 +390,7 @@ Step back down that eleven-degree tilted aisle, out the left cabin door, and pau
 ### Power & Configuration Schedule
 
 | Flight Phase | Manifold Pressure | Prop RPM | Mixture | Cowl Flaps | Boost Pumps | Target Airspeed |
-| :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+|:--- |:--- |:--- |:--- |:--- |:--- |:--- |
 | **Idle / Warm-Up** | ~12–15" Hg | 800–1,000 | Auto-Rich | **OPEN** | OFF | — |
 | **Takeoff *(1 min max)*** | **48" Hg** | **2,700** | Auto-Rich | **TRAIL** | **ON** | Rotate **97 MPH (84 kt)** |
 | **Initial Climb (METO)** | **40–42" Hg** | **2,550** | Auto-Rich | **TRAIL** | **ON** (< 1,000') | **105–115 MPH (91–100 kt)** |
@@ -420,7 +404,7 @@ Step back down that eleven-degree tilted aisle, out the left cabin door, and pau
 ### Airspeed Limits (Remember: Cockpit Dial = MPH!)
 
 | V-Speed | Cockpit ASI (MPH) | Knots (KIAS) | Why Nature Cares |
-| :--- | :--- | :--- | :--- |
+|:--- |:--- |:--- |:--- |
 | **$V_{ne}$** (Never Exceed) | **256 MPH** | 222 kt | Structural redline |
 | **$V_{no}$** (Max Structural Cruise) | **211 MPH** | 183 kt | Top of the green arc |
 | **$V_{fe}$** (Max Flaps Extended) | **112 MPH** | 97 kt | Full flaps (¼ flap up to ~130 MPH on some POHs) |
@@ -432,7 +416,7 @@ Step back down that eleven-degree tilted aisle, out the left cabin door, and pau
 ### Engine & Systems Redlines (Pratt & Whitney R-1830-92)
 
 | Parameter | Minimum | Happy Place | Maximum |
-| :--- | :--- | :--- | :--- |
+|:--- |:--- |:--- |:--- |
 | **Oil Temperature** | **40°C** (run-up / takeoff) | **60°C – 85°C** | **100°C** |
 | **Oil Pressure** | **50 PSI** (idle) / **65 PSI** (flight) | **75 – 85 PSI** | **100 PSI** (cold burst limit) |
 | **Cylinder Head Temp (CHT)** | **100°C** (takeoff) | **150°C – 205°C** | **232°C** cont. / **260°C** (1 min) |

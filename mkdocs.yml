@@ -32,7 +32,6 @@ theme:
     - navigation.instant
     - navigation.tracking
     - navigation.sections
-    - navigation.expand
     - navigation.top
     - navigation.footer
     - search.suggest
@@ -76,6 +75,36 @@ extra_css:
 
 nav:
   - Home: index.md
-  - Douglas DC-3 (Duckworks Mod):
-      - Physics, Quirks & History (Storytelling Guide): dc3_storytelling_guide.md
-      - Master Flight Tutorial (Cold & Dark to Shutdown): dc3_duckworks_tutorial.md
+  - Douglas DC-3 (Duckworks — MSFS):
+      - Storytelling Guide: dc3_storytelling_guide.md
+      - Master Flight Tutorial: dc3_duckworks_tutorial.md
+  - Cirrus SR22T G6 (Working Title — MSFS):
+      - Storytelling Guide: sr22_storytelling_guide.md
+      - Master Flight Tutorial: sr22_msfs_tutorial.md
+  - Beechcraft Bonanza A36 / A36TC (Black Square — MSFS):
+      - Storytelling Guide: bonanza_storytelling_guide.md
+      - Master Flight Tutorial: bonanza_blacksquare_tutorial.md
+  - Beechcraft Baron 58 / 58P (Black Square — MSFS):
+      - Storytelling Guide: baron_storytelling_guide.md
+      - Master Flight Tutorial: baron_blacksquare_tutorial.md
+  - Piper M500 / FSR500 (FSReborn — MSFS):
+      - Storytelling Guide: m500_storytelling_guide.md
+      - Master Flight Tutorial: m500_fsreborn_tutorial.md
+  - Socata / Daher TBM 850 (Black Square — MSFS):
+      - Storytelling Guide: tbm850_storytelling_guide.md
+      - Master Flight Tutorial: tbm850_blacksquare_tutorial.md
+  - ATR 72-600 / AT76 (DeltaWing — X-Plane 12):
+      - Storytelling Guide: at76_storytelling_guide.md
+      - Master Flight Tutorial: at76_deltawing_tutorial.md
+  - Embraer Phenom 300E (FSReborn — MSFS 2024):
+      - Storytelling Guide: phenom300e_storytelling_guide.md
+      - Master Flight Tutorial: phenom300e_fsreborn_tutorial.md
+  - Dassault Falcon 8X (Aerobask — X-Plane 12):
+      - Storytelling Guide: falcon8x_storytelling_guide.md
+      - Master Flight Tutorial: falcon8x_aerobask_tutorial.md
+  - Boeing 737 MAX 8 (iFly — MSFS):
+      - Storytelling Guide: b737max_storytelling_guide.md
+      - Master Flight Tutorial: b737max_ifly_tutorial.md
+  - Airbus A380-842 (FlyByWire A380X — MSFS):
+      - Storytelling Guide: a380_storytelling_guide.md
+      - Master Flight Tutorial: a380_flybywire_tutorial.md

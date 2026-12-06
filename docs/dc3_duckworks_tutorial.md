@@ -15,22 +15,6 @@ This tutorial takes you from a completely **Cold & Dark** cockpit all the way th
 > [!IMPORTANT]
 > The default and Duckworks Classic/Retrofit DC-3 Airspeed Indicator (ASI) is calibrated in **statute Miles Per Hour (MPH)**, **not knots** (unless you have installed a third-party knots-gauge mod). Confusing knots for MPH during takeoff or approach is the #1 cause of premature rotation or low-speed stalls in the DC-3. Throughout this guide, airspeeds are listed as **`MPH (Knots)`** so you can read the cockpit gauge directly while staying aligned with ATC/charts.
 
-### Duckworks Custom Instrument Views
-Duckworks adds 10 tailored instrument views (typically accessed via `Ctrl + 1` through `Ctrl + 0` depending on your MSFS bindings):
-
-| View | Cockpit Area | Key Controls Located Here |
-| :--- | :--- | :--- |
-| **1** | Pilot Panel | Flight instruments (ASI in MPH, attitude, altimeter, VSI, gyro compass) |
-| **2** | Middle Panel | Manifold pressure, RPM, CHT, oil temp/press, fuel press, carb air temp, fuel quantity |
-| **3** | Copilot Panel | Suction gauge, hydraulic pressure gauges, de-ice pressure, right-side flight instruments |
-| **4** | Pedestal | Propellers, throttles, mixtures, supercharger blowers, carb heat, elevator/rudder/aileron trim, tailwheel lock |
-| **5** | Under Pedestal | Left & Right fuel tank selectors, fuel crossfeed valve, parking brake |
-| **6** | Overhead | Master battery/cart, magnetos & master ignition, starters/boosters/primers, fuel boost pumps, lights, avionics master |
-| **7** | Sperry / GPS Console | Sperry A-3 Gyro-Pilot (Classic) or GNS 530/430 + KAP 140 (Retrofit) |
-| **8** | Cowlings / Hyd. Pressure | Cowl flap levers, main/brake hydraulic pressure gauges |
-| **9** | Hydraulic Levers | Landing gear lever, gear safety latch, wing flap lever, **engine hydraulic pump selector (blue lever)**, hand pump |
-| **10** | Cabin | Passenger / cargo cabin view (and openable cockpit door) |
-
 > [!TIP]
 > **Duckworks Switch & Hardware Notes:**
 > - **Avionics Master & Beacon Light:** Duckworks replaces Aeroplane Heaven's unrealistic "Cold & Dark" and "Quick Start" overhead buttons with functional **Avionics Master** and **Beacon Light** switches.
@@ -59,14 +43,14 @@ flowchart LR
 
 Before touching a single electrical switch, a DC-3 crew inspects the mechanical state of the cockpit—starting with **hydraulics and landing gear safety**.
 
-### Step 1.1: Hydraulic & Landing Gear Safety Check *(Views 5, 8, 9)*
+### Step 1.1: Hydraulic & Landing Gear Safety Check
 1. **Parking Brake:** Verify **SET** (pull the red parking brake knob on the lower pedestal out while depressing toe brakes, or verify it is pulled out).
 2. **Landing Gear Lever:** Verify **NEUTRAL** (or DOWN if on ground per local SOP, with latch engaged) and verify the **Landing Gear Safety Latch** (red latch handle on the floor by the pilot's right hip) is **DOWN / LOCKED**.
 3. **Wing Flap Lever:** Verify **NEUTRAL** (flaps UP).
-4. **Manual Hydraulic Hand Pump & Pressure Check *(Views 8 & 9)*:**
+4. **Manual Hydraulic Hand Pump & Pressure Check:**
    - Check the **Main Hydraulic Pressure** gauge and **Brake Pressure** accumulator gauge on the right side of the cockpit.
    - If hydraulic pressure is below **500–600 PSI**, pump the **Hydraulic Hand Pump** (between the seats) until pressure builds into the green arc (**600–850 PSI**).
-5. **Engine Hydraulic Pump Selector (Blue Lever, behind/right of pedestal in View 9):** Verify accessible—you will verify it **FORWARD** before flight (critical for the autopilot in Duckworks).
+5. **Engine Hydraulic Pump Selector (Blue Lever, behind/right of pedestal):** Verify accessible—you will verify it **FORWARD** before flight (critical for the autopilot in Duckworks).
 
 > [!NOTE]
 > **Why It Matters — The Real DC-3 Hydraulic System:**
@@ -75,7 +59,7 @@ Before touching a single electrical switch, a DC-3 crew inspects the mechanical 
 > - **Why the Gear Safety Latch?** The DC-3 has no modern squat-switch electronic interlock on the gear handle itself. The floor-mounted **safety latch** physically blocks the hydraulic gear lever from being pushed to UP on the ground—and engages mechanical down-locks (bungees/pins) on the main gear struts.
 > - **Why NEUTRAL for Gear & Flap Handles?** The DC-3 uses selector valves that must be returned to **NEUTRAL** once travel finishes. Leaving a valve in UP or DOWN keeps the system pressurized against the end stops or allows fluid to bypass back to the reservoir, bleeding off pressure needed for brakes and other systems.
 
-### Step 1.2: Pedestal & Controls Setup *(Views 4 & 5)*
+### Step 1.2: Pedestal & Controls Setup
 1. **Control Gust Locks:** Verify removed / flight controls move freely.
 2. **Throttles (Center levers):** **CLOSED**, then cracked open approximately **½ inch (~10–15%)** once ready for start.
 3. **Propeller Levers (Left levers):** **FULL FORWARD** (Low Pitch / High RPM — *"Forward for Fine Pitch"*).
@@ -84,10 +68,10 @@ Before touching a single electrical switch, a DC-3 crew inspects the mechanical 
    - *What is this?* Each R-1830 engine has a gear-driven centrifugal air compressor—the **supercharger** (nicknamed the **"blower"**)—built into the rear of the engine. It pressurizes the incoming air-fuel charge so the engine can still breathe and make power in thin, high-altitude air. The yellow levers control a hydraulic two-speed gear clutch: **LOW** (~7.15:1 impeller speed) and **HIGH** (~10:1 impeller speed).
    - *Why LOW before start?* On the ground, outside air is already thick and dense. **LOW BLOWER** is all the engine needs from sea level up to ~8,000–10,000 ft. Leaving the blower in HIGH on the ground or at low altitude wastes 50–80 HP just spinning the faster gear train, adds unnecessary drag during cranking, and dangerously over-compresses and overheats the intake charge—leading to **overboosting** and destructive **detonation** once you add power. (We will only touch HIGH BLOWER if climbing above ~8,000–10,000 ft in Phase 6.)
 6. **Carburetor Heat Levers (Small levers behind mixtures):** **COLD** (full forward) and friction/lock set.
-7. **Cowl Flaps *(View 8)*:** **OPEN** (full open for ground cooling).
+7. **Cowl Flaps:** **OPEN** (full open for ground cooling).
    - *What are these & why OPEN?* Cowl flaps are a ring of hydraulically actuated hinged metal doors around the trailing edge of each engine cowling (nacelle). Because the R-1830 is **100% air-cooled**—with no radiator or electric fan—it depends on an air-pressure drop from the front of the cowling to the rear to pull air through tight metal baffles around all 14 cylinders (especially the **rear row of 7 cylinders**, which sit tucked behind the front row). Sitting still or taxiing on the ground, you have **no forward ram air**, only weak prop wash near the blade roots. Opening the cowl flaps wide opens the exit path so heat can escape and cooling air can circulate; leaving them closed on the ground traps stagnant, superheated air inside the cowling and will rapidly overheat the cylinders and oil. *(Note: Because cowl flaps are hydraulic on the DC-3, you need the hand-pumped pressure from Step 1.1 to open them if they were left closed after the last flight!)*
-8. **Tailwheel Lock *(View 4)*:** **UNLOCKED** for ramp taxi (you will lock it on the runway).
-9. **Fuel Tank Selectors *(View 5)*:**
+8. **Tailwheel Lock:** **UNLOCKED** for ramp taxi (you will lock it on the runway).
+9. **Fuel Tank Selectors:**
    - **Left Engine Selector:** **LEFT MAIN**
    - **Right Engine Selector:** **RIGHT MAIN**
    - **Fuel Crossfeed Valve:** **OFF**
@@ -98,7 +82,7 @@ Before touching a single electrical switch, a DC-3 crew inspects the mechanical 
 > - Unlike modern airliners, there is **no fuel transfer pump** between tanks. Instead, either engine can draw from any tank via its selector valve, and a crossfeed valve lets one engine's mechanical fuel pump feed both engines in an emergency.
 > - **Always start, take off, and land on the MAIN tanks.** The main tanks are positioned forward near the center of gravity, have superior baffled sump geometry to prevent unporting (sucking air) during steep nose-high climbs or pitch changes, and carry the primary fuel-level sensors. Aux tanks are strictly for level cruise.
 
-### Step 1.3: Electrical Power & Overhead Setup *(View 6)*
+### Step 1.3: Electrical Power & Overhead Setup
 1. **Magneto Switches (Left & Right):** Verify **OFF**.
 2. **Master Ignition Switch (White circular "PULL OFF" knob between L/R Mag switches):** Verify **OFF** (pulled out) while setting up switches.
 3. **All Exterior & Interior Lights:** **OFF** (except Navigation Lights ON if night/dusk, and **Beacon Light ON** immediately prior to engine start).
@@ -107,7 +91,7 @@ Before touching a single electrical switch, a DC-3 crew inspects the mechanical 
 6. **Battery / Ground Power Selector (3-way switch on upper right overhead):**
    - Select **BATTERY CART** (External Power) if available at the ramp, or **SHIP BATTERY** (ON) if starting in the bush without ground power.
 7. **Master Battery Switch:** **ON**.
-8. **Check Fuel Quantities *(View 2)*:** Rotate the 4-way **Fuel Quantity Selector** through Left Main, Right Main, Left Aux, and Right Aux to verify your fuel load matches your flight plan.
+8. **Check Fuel Quantities:** Rotate the 4-way **Fuel Quantity Selector** through Left Main, Right Main, Left Aux, and Right Aux to verify your fuel load matches your flight plan.
 9. **Warning Lights & Gauges:** Verify low oil pressure and low fuel pressure warning lights illuminate (confirming bulbs work!).
 10. **Beacon Light:** **ON** (signals ramp crew that props are about to turn).
 
@@ -134,26 +118,26 @@ Before you touch the starter, understand *why* starting a big radial is a choreo
 3. **Ignition Booster ("Shower of Sparks"):** Magnetos generate their own electricity by spinning magnets—which means at slow cranking speeds, magneto spark is too weak to reliably light cold fuel. The **Ignition Booster** coil feeds battery power into a vibrating induction coil to deliver a hot, continuous shower of sparks to the starting spark plugs until the engine fires.
 4. **Electric Primer:** With the mixture in **IDLE CUT-OFF**, the Stromberg carburetor delivers *zero* fuel. Holding the **Primer** switch sprays raw atomized fuel directly into the top intake ports (supercharger diffuser / cylinder intake pipes) so the engine catches smoothly without backfiring out the carburetor.
 
-### Step 2.1: Starting Engine #2 (Right Engine) *(Views 6, 4, 2)*
+### Step 2.1: Starting Engine #2 (Right Engine)
 1. **Master Ignition ("PULL OFF" knob):** Push **IN (ON)**.
-2. **Right Fuel Boost Pump *(View 6)*:** **ON**.
-   - Look at the **Fuel Pressure Gauge *(View 2)***: verify Right fuel pressure rises to **14–16 PSI** and the Right Low Fuel Pressure light extinguishes.
-3. **Right Throttle *(View 4)*:** Cracked open **~½ inch (10–15%)**.
+2. **Right Fuel Boost Pump:** **ON**.
+   - Look at the **Fuel Pressure Gauge**: verify Right fuel pressure rises to **14–16 PSI** and the Right Low Fuel Pressure light extinguishes.
+3. **Right Throttle:** Cracked open **~½ inch (10–15%)**.
 4. **Right Propeller:** Confirm **FULL FORWARD** (Fine Pitch).
 5. **Right Mixture:** Confirm **IDLE CUT-OFF**.
 6. **Clear Area:** Visually check out the right window—*"Clear Right!"*
-7. **Pre-Prime *(View 6)*:** Click and **HOLD** the **Right Engine Primer** switch for **3–5 seconds** (longer—up to 6–8 seconds—if outside air temperature is near freezing; note Duckworks models cold-weather starting difficulty!).
+7. **Pre-Prime:** Click and **HOLD** the **Right Engine Primer** switch for **3–5 seconds** (longer—up to 6–8 seconds—if outside air temperature is near freezing; note Duckworks models cold-weather starting difficulty!).
    - *Duckworks Tip:* The primer switch is **momentary (spring-loaded)** and has a small clickspot—you must **click and hold** it; it will not latch on its own.
-8. **Energize / Crank Starter *(View 6)*:**
+8. **Energize / Crank Starter:**
    - Engage the **Right Starter (Energize / Start)** switch. Wait **~3–5 seconds** (simulating flywheel spin-up) or engage **Mesh** to begin turning the blades.
    - Let the right propeller turn **6 to 9 blades** with Magnetos still OFF (clearing hydraulic lock and scavenging oil).
-9. **Magnetos & Ignition Boost *(View 6)*:**
+9. **Magnetos & Ignition Boost:**
    - Turn **Right Magneto** switch to **BOTH**.
    - Engage **Right Ignition Booster** (if modeled as separate/integrated with mesh) and **click-and-hold the Right Primer** while cranking until the engine coughs and catches with a puff of radial smoke!
-10. **Mixture Forward *(View 4)*:**
+10. **Mixture Forward:**
     - **The instant the engine fires and catches**, smoothly move the **Right Mixture Lever** from **IDLE CUT-OFF** up to **AUTO-RICH** (third detent from bottom: *Cut-Off → Auto-Lean → Auto-Rich → Full Rich*).
     - Release the primer and confirm starter/mesh switches return to OFF.
-11. **Immediate Post-Start Check *(View 2)*:**
+11. **Immediate Post-Start Check:**
     - **Throttle:** Adjust immediately to hold **800–1,000 RPM** (do NOT let a cold radial race above 1,000 RPM!).
     - **Oil Pressure:** Must rise into the normal range (**50–90 PSI** cold; normal warm is **75–85 PSI**) within **30 seconds**. If no oil pressure in 30 seconds, pull mixture to IDLE CUT-OFF immediately!
     - **Right Fuel Boost Pump:** Switch **OFF** and confirm the engine-driven mechanical fuel pump holds **14–16 PSI** on its own.
@@ -176,31 +160,31 @@ Repeat the exact same procedure for **Engine #1 (Left)**:
 
 ## Phase 3: After Start, Warm-Up & Taxi
 
-### Step 3.1: Electrical Transition & Systems Checks *(Views 2, 3, 6, 9)*
-1. **Generator Check & Battery Cart Disconnect *(View 6)*:**
-   - Briefly nudge RPM to ~1,200–1,400 RPM (only once oil pressure is steady) or observe the **Left & Right Ammeters *(View 6)***. On the DC-3, the engine-driven DC generators don't generate enough voltage to close their reverse-current relays ("cut in") until roughly **1,200–1,400 RPM**.
+### Step 3.1: Electrical Transition & Systems Checks
+1. **Generator Check & Battery Cart Disconnect:**
+   - Briefly nudge RPM to ~1,200–1,400 RPM (only once oil pressure is steady) or observe the **Left & Right Ammeters**. On the DC-3, the engine-driven DC generators don't generate enough voltage to close their reverse-current relays ("cut in") until roughly **1,200–1,400 RPM**.
    - Switch **Battery / Ground Power Selector** from **BATTERY CART** to **SHIP BATTERY** (charging the aircraft's batteries on the generators).
-2. **Inverter Switch *(View 6)*:** **ON** (powers AC cockpit instruments/avionics).
-3. **Avionics Master Switch *(View 6)*:** **ON**.
+2. **Inverter Switch:** **ON** (powers AC cockpit instruments/avionics).
+3. **Avionics Master Switch:** **ON**.
    - Now configure your **radios, transponder (STBY), VOR/ADF frequencies, or GNS 530/430 (Retrofit)**.
-4. **Vacuum / Suction Gauge *(View 3)*:** Verify **4.0–5.0" Hg** (3.75–4.25" Hg minimum). Vacuum pumps on the engines spin the air-driven **Attitude Indicator**, **Directional Gyro**, and **Sperry A-3 Gyro-Pilot**.
-5. **Hydraulic Pressure *(View 3 / 8)*:** Verify **650–850 PSI** steady from the engine-driven pumps.
-6. **Engine Hydraulic Pump Selector (Blue Lever, View 9):**
+4. **Vacuum / Suction Gauge:** Verify **4.0–5.0" Hg** (3.75–4.25" Hg minimum). Vacuum pumps on the engines spin the air-driven **Attitude Indicator**, **Directional Gyro**, and **Sperry A-3 Gyro-Pilot**.
+5. **Hydraulic Pressure:** Verify **650–850 PSI** steady from the engine-driven pumps.
+6. **Engine Hydraulic Pump Selector (Blue Lever):**
    - Move the **Blue Lever FORWARD** (and lock/seat it).
    - *Duckworks Critical Note:* In Duckworks, the **Sperry Gyro-Pilot** (and Retrofit autopilot) **will NOT engage** unless this blue hydraulic selector lever is set to the **FORWARD** position!
-7. **Warm-Up Patience *(View 2)*:**
+7. **Warm-Up Patience:**
    - Warm both engines at **1,000 RPM** with **Cowl Flaps FULL OPEN** until:
      - **Oil Temperature** reaches at least **40°C** (green arc).
      - **Cylinder Head Temperature (CHT)** reaches at least **100°C**.
    - *Why 1,000 RPM?* Below 800 RPM, radial spark plugs (especially on the bottom cylinders where oil accumulates) foul quickly with lead and carbon, and piston lubrication from splash oil is minimal. At 1,000 RPM, the engines warm cleanly and smoothly.
-8. **Flight Instruments *(View 1)*:**
+8. **Flight Instruments:**
    - Set **Altimeter** to local barometric pressure (QNH).
    - Uncage and align **Directional Gyro / Gyro Compass** with the magnetic whiskey compass.
-9. **Lights *(View 6)*:** **Navigation Lights ON** (as required), **Taxi / Passing Light ON** when ready to roll.
+9. **Lights:** **Navigation Lights ON** (as required), **Taxi / Passing Light ON** when ready to roll.
 
 ### Step 3.2: Taxiing a Large Taildragger
-1. **Tailwheel Lock *(View 4)*:** Verify **UNLOCKED** (free-castering 360°) for turns out of parking.
-2. **Release Parking Brake *(View 5)*:** Push the red knob in while tapping toe brakes.
+1. **Tailwheel Lock:** Verify **UNLOCKED** (free-castering 360°) for turns out of parking.
+2. **Release Parking Brake:** Push the red knob in while tapping toe brakes.
 3. **Steering Technique:**
    - **Lead with Differential Throttle, Finish with Brakes:** To turn left, advance the **Right (#2)** throttle slightly while keeping Left (#1) at idle. Use brief, light taps on the left toe brake only to initiate or tighten the turn.
    - **Never ride the brakes!** Real DC-3 hydraulic expander-tube / drum brakes overheat rapidly, causing brake fade or blown tires.
@@ -214,8 +198,8 @@ Repeat the exact same procedure for **Engine #1 (Left)**:
 
 Stop at the run-up bay facing into the wind (for maximum cooling airflow over the cylinders), align straight, **lock the tailwheel** (optional while parked), and **set the Parking Brake**.
 
-### Step 4.1: Engine Run-Up *(Views 2, 4, 6)*
-1. **Verify Temperatures First *(View 2)*:**
+### Step 4.1: Engine Run-Up
+1. **Verify Temperatures First:**
    - **Oil Temp:** **≥ 40°C** (critical before cycling propellers!).
    - **CHT:** **100°C–200°C**.
 2. **Hold Control Yoke Full Aft:** Keeps the tail firmly planted on the ground during high-power ground checks!
@@ -234,33 +218,33 @@ Stop at the run-up bay facing into the wind (for maximum cooling airflow over th
    - Switch **Left Magneto** from **BOTH → LEFT** (note RPM drop, should be **≤ 75–100 RPM**, typically ~40–65 RPM) → **BOTH** → **RIGHT** (note RPM drop) → **BOTH**.
    - Repeat for **Right Engine**.
    - *Why check at field barometric pressure?* At ~30" Hg (ambient pressure), the supercharger impeller is neither choking nor heavily compressing intake air, giving a clean, repeatable baseline where a fouled spark plug or failing magneto coil immediately reveals itself without stressing the engine on the ground.
-5. **Carburetor Heat Check *(Views 2 & 4)*:**
+5. **Carburetor Heat Check:**
    - At ~1,500–1,700 RPM, pull each **Carb Heat lever** aft to **HOT**.
-   - Confirm a slight drop in Manifold Pressure / RPM and a **rise in Carburetor Air Temperature (CAT)** on the center panel gauge *(View 2)*.
+   - Confirm a slight drop in Manifold Pressure / RPM and a **rise in Carburetor Air Temperature (CAT)** on the center panel gauge.
    - Return **Carb Heat** to **COLD** and verify lock is set.
 6. **Supercharger (Blower) Check *(Optional — High-Altitude Ops Only)*:**
    - If you plan to cruise above 10,000 ft, at **1,700 RPM** (minimum **45 PSI oil pressure** required to actuate the hydraulic blower clutch), briefly shift **Blower Lever → HIGH** (confirm a slight MP rise / brief oil pressure dip), then immediately return to **LOW BLOWER** for takeoff.
 7. **Throttle Back to Idle (~800–1,000 RPM):** Verify engines idle smoothly without stalling.
 
-### Step 4.2: Before Takeoff Checklist *(Views 1, 4, 5, 6, 8, 9)*
+### Step 4.2: Before Takeoff Checklist
 1. **Flight Controls:** Full, free, and correct movement (check rudder, ailerons, elevator).
-2. **Trim Settings *(View 4)*:**
+2. **Trim Settings:**
    - **Elevator Trim:** Set slightly **Nose Down** (approx. **0 to 1° nose down**, or slightly forward of neutral depending on CG). *Important in MSFS/Duckworks:* Default neutral/aft trim makes the DC-3 pitch violently nose-up right off the runway!
    - **Rudder Trim:** Set **2°–3° Right (Nose Right)** to counter left-turning propeller torque/P-factor on takeoff.
    - **Aileron Trim:** **0° (Neutral)**.
-3. **Fuel Selectors *(View 5)*:** **LEFT MAIN / RIGHT MAIN**, Crossfeed **OFF**.
-4. **Fuel Boost Pumps *(View 6)*:** **ON** (Left & Right — mandatory below 1,000 ft AGL so an engine-driven fuel pump failure on takeoff won't kill an engine at V2!).
-5. **Mixtures *(View 4)*:** **AUTO-RICH**.
+3. **Fuel Selectors:** **LEFT MAIN / RIGHT MAIN**, Crossfeed **OFF**.
+4. **Fuel Boost Pumps:** **ON** (Left & Right — mandatory below 1,000 ft AGL so an engine-driven fuel pump failure on takeoff won't kill an engine at V2!).
+5. **Mixtures:** **AUTO-RICH**.
    - *Note on Auto-Rich vs. Full Rich:* The Stromberg carburetor's **AUTO-RICH** setting automatically meters the exact rich mixture needed for cooling and detonation prevention at 48" Hg takeoff power, compensated for barometric altitude. **FULL RICH (Emergency)** bypasses the aneroid bellows and floods excess fuel—reserved for emergencies (carburetor bellows failure or single-engine maximum power).
-6. **Propellers *(View 4)*:** **FULL FORWARD** (2,700 RPM).
-7. **Supercharger Blowers *(View 4)*:** **LOW BLOWER**.
-8. **Carburetor Heat *(View 4)*:** **COLD & LOCKED**.
-9. **Cowl Flaps *(View 8)*:** **TRAIL** (or **OPEN** if outside air temperature is very hot > 30°C; **TRAIL** is standard for normal takeoff to reduce drag and prevent tail buffet, while keeping CHT below 232°C).
-10. **Wing Flaps *(View 9)*:** **UP (0°)** (standard takeoff) and handle **NEUTRAL**.
+6. **Propellers:** **FULL FORWARD** (2,700 RPM).
+7. **Supercharger Blowers:** **LOW BLOWER**.
+8. **Carburetor Heat:** **COLD & LOCKED**.
+9. **Cowl Flaps:** **TRAIL** (or **OPEN** if outside air temperature is very hot > 30°C; **TRAIL** is standard for normal takeoff to reduce drag and prevent tail buffet, while keeping CHT below 232°C).
+10. **Wing Flaps:** **UP (0°)** (standard takeoff) and handle **NEUTRAL**.
     - *Why No Flaps?* The DC-3's huge split flaps create enormous drag and very little extra lift. Standard takeoffs are always **0° flaps** (quarter flaps / ~10°–20° are only used for extreme short/soft-field operations).
-11. **Hydraulic Pressure & Selector *(Views 8 & 9)*:** Pressure **650–850 PSI**, **Blue Pump Selector FORWARD**, **Gear Safety Latch DOWN** (you will unlock it only after liftoff—or confirm how Duckworks requires it unlocked prior to retraction).
-12. **Lights & Avionics *(View 6)*:** **Landing Lights ON**, **Pitot Heat ON** (if IMC or OAT < 10°C), **Transponder ALT**.
-13. **Line Up on Runway & LOCK TAILWHEEL *(View 4)*:**
+11. **Hydraulic Pressure & Selector:** Pressure **650–850 PSI**, **Blue Pump Selector FORWARD**, **Gear Safety Latch DOWN** (you will unlock it only after liftoff—or confirm how Duckworks requires it unlocked prior to retraction).
+12. **Lights & Avionics:** **Landing Lights ON**, **Pitot Heat ON** (if IMC or OAT < 10°C), **Transponder ALT**.
+13. **Line Up on Runway & LOCK TAILWHEEL:**
     - Roll straight ahead for 10–15 feet on the runway centerline so the free-castering tailwheel straightens behind the fuselage.
     - Push/pull the **Tailwheel Lock Lever** to **LOCKED**.
 
@@ -297,7 +281,7 @@ Memorize this before moving a single lever in flight:
 4. **Rotate:** At **97 MPH (84 kt)**, apply gentle back pressure to lift off cleanly into a shallow climb pitch (**~5°–7° nose up**).
 
 ### Step 5.2: After Takeoff & METO Power Transition
-1. **Positive Rate of Climb — Landing Gear UP *(View 9)*:**
+1. **Positive Rate of Climb — Landing Gear UP:**
    - Once climbing steadily with no usable runway remaining, tap the toe brakes momentarily (stops spinning main wheels before they retract into the nacelles!).
    - Unlock the **Landing Gear Safety Latch (UP)**, move the **Landing Gear Lever to UP**.
    - Watch the gear retract (the DC-3's main wheels remain partially exposed in the nacelles by design—this saved weight and protected the nacelles in a wheels-up belly landing!).
@@ -313,8 +297,8 @@ Memorize this before moving a single lever in flight:
 4. **Climb Power & Cleanup (passing 1,000 ft AGL):**
    - **Throttles:** Reduce to **36" Hg**.
    - **Propellers:** Reduce to **2,350 RPM** (sync both needles to eliminate the propeller "wah-wah-wah" beat!).
-   - **Fuel Boost Pumps *(View 6)*:** **OFF** (above 1,000 ft AGL; confirm engine-driven pumps hold 14–16 PSI).
-   - **Cowl Flaps *(View 8)*:** **TRAIL** (open slightly if CHT climbs above **205°C / 400°F**; max continuous CHT is **232°C / 450°F**).
+   - **Fuel Boost Pumps:** **OFF** (above 1,000 ft AGL; confirm engine-driven pumps hold 14–16 PSI).
+   - **Cowl Flaps:** **TRAIL** (open slightly if CHT climbs above **205°C / 400°F**; max continuous CHT is **232°C / 450°F**).
    - **Landing Lights:** **OFF**.
    - **Trim:** Re-trim elevator and rudder for hands-off **120 MPH (105 kt)** climb (~600–800 FPM).
 
@@ -325,7 +309,7 @@ Memorize this before moving a single lever in flight:
 ### Step 6.1: Managing the Climb & Two-Stage Supercharger
 As you climb into thinner air:
 - **Advance Throttles Gradually:** Every 1,000–2,000 feet, manifold pressure will slowly sag as outside air density drops. Gently push the throttles forward to hold **36" Hg**.
-- **Monitor Temperatures *(View 2)*:**
+- **Monitor Temperatures:**
   - Keep **CHT** in the **150°C–205°C** sweet spot (limit 232°C continuous / 260°C takeoff).
   - Keep **Oil Temp** between **60°C–85°C** (max 100°C).
   - Watch **Carburetor Air Temp (CAT)** if flying through clouds or moist air: if CAT sits between **-5°C and +15°C** in visible moisture or high humidity, you are in the **carburetor icing zone**! Add just enough **Carb Heat** to keep CAT around **+15°C to +25°C** (or above +30°C briefly to melt existing ice).
@@ -343,7 +327,7 @@ Eventually (around **7,500–9,500 ft MSL** depending on outside temperature), y
 **How to Shift to High Blower Safely (Above ~8,000–10,000 ft when needed):**
 1. Ensure **Mixtures** are in **AUTO-RICH**.
 2. **Retard Throttles slightly** (~4–6" Hg reduction) *before* shifting so the sudden boost jump doesn't overboost the engines!
-3. Move **Supercharger / Blower Levers *(View 4)*** smoothly to **HIGH BLOWER** (one engine at a time or together, watching MP).
+3. Move **Supercharger / Blower Levers** smoothly to **HIGH BLOWER** (one engine at a time or together, watching MP).
 4. Adjust throttles smoothly back to desired climb/cruise manifold pressure (do not exceed **36" Hg** climb or **30" Hg** cruise).
 5. *Before Descending Below 8,000–9,000 ft:* Retard throttles slightly and shift **Blowers back to LOW BLOWER**!
 
@@ -356,18 +340,18 @@ Never chop power the instant you reach cruise altitude—the DC-3 is a heavy dra
 2. **Set Cruise Power (Power → Props → Mixture):**
    - **Throttles:** Reduce smoothly to **30" Hg** (Normal Cruise) — or **26"–28" Hg** for Long-Range Economy Cruise.
    - **Propellers:** Reduce smoothly to **2,050 RPM** (Normal Cruise) — or **1,800–1,950 RPM** for Long-Range Economy Cruise. Sync both props carefully!
-   - **Mixtures *(View 4)*:** Move from **AUTO-RICH** back one detent to **AUTO-LEAN**.
+   - **Mixtures:** Move from **AUTO-RICH** back one detent to **AUTO-LEAN**.
      - *How Duckworks Models Auto-Lean:* The Stromberg carburetor's barometric bellows automatically adjust fuel flow for air density as altitude changes, leaning the mixture by ~15–20% compared to Auto-Rich—dropping combined fuel burn from ~120 GPH in climb down to **~85–95 GPH** in cruise!
-3. **Cowl Flaps *(View 8)*:** **CLOSED** (or **TRAIL** if warm weather keeps CHT above 180°C). Closing cowl flaps in cruise reduces drag noticeably and adds ~5–8 MPH of airspeed!
+3. **Cowl Flaps:** **CLOSED** (or **TRAIL** if warm weather keeps CHT above 180°C). Closing cowl flaps in cruise reduces drag noticeably and adds ~5–8 MPH of airspeed!
 4. **Fuel Management (Aux Tanks in Cruise):**
-   - Once established in level cruise, switch **Left & Right Fuel Selectors *(View 5)*** to **LEFT AUX / RIGHT AUX** (turn Boost Pumps ON momentarily while switching tanks, confirm steady 14–16 PSI fuel pressure, then Boost Pumps OFF).
+   - Once established in level cruise, switch **Left & Right Fuel Selectors** to **LEFT AUX / RIGHT AUX** (turn Boost Pumps ON momentarily while switching tanks, confirm steady 14–16 PSI fuel pressure, then Boost Pumps OFF).
    - Burn the Auxiliary tanks down first (leaving a 15–20 gal safety buffer so you never run a tank dry), then return to **MAIN TANKS** well before descent and landing.
 
-### Step 6.3: Operating the Autopilot *(View 7 & View 9)*
+### Step 6.3: Operating the Autopilot
 
 > [!IMPORTANT]
 > **Duckworks Prerequisite (Both Classic & Retrofit):**
-> Before engaging **either** autopilot, verify the **Blue Engine Hydraulic Pump Selector Lever *(View 9)*** is pushed **FORWARD**! If it is aft, the autopilot will immediately disconnect or refuse to engage.
+> Before engaging **either** autopilot, verify the **Blue Engine Hydraulic Pump Selector Lever** is pushed **FORWARD**! If it is aft, the autopilot will immediately disconnect or refuse to engage.
 
 #### Option A: Classic Cockpit — Sperry A-3 Gyro-Pilot
 The Sperry A-3 is a marvel of 1930s engineering: **vacuum-driven gyroscopes** sense pitch, roll, and heading errors, and open tiny air-oil valves that move **hydraulic servo pistons** connected directly to the control cables!
@@ -381,7 +365,7 @@ The Sperry A-3 is a marvel of 1930s engineering: **vacuum-driven gyroscopes** se
    - **Gyro Precession:** Every 15–20 minutes, compare the gyro compass to your magnetic whiskey compass and correct drift.
 
 #### Option B: Retrofit Cockpit — KAP 140 & GNS 530/430
-1. Verify **Blue Hydraulic Lever *(View 9)*** is **FORWARD** and **Avionics Master *(View 6)*** is **ON**.
+1. Verify **Blue Hydraulic Lever** is **FORWARD** and **Avionics Master** is **ON**.
 2. Trim the aircraft near level flight.
 3. Press **AP** on the KAP 140, then select **HDG** (Duckworks enables heading bug adjustment via the gyro compass knob!) or **NAV** (with GNS 530 in VLOC or GPS mode), and **ALT** or **VS** (use UP/DN buttons to set vertical speed).
 
@@ -399,8 +383,8 @@ Descending a radial-engine airliner requires **planning 25–35 miles out**. You
 
 ### Step 7.1: Top of Descent (TOD)
 Calculate TOD for a gentle **500 FPM** descent (~3 nm per 1,000 ft to lose, plus ~5 nm to slow down):
-1. **Fuel Selectors *(View 5)*:** Confirm **LEFT MAIN / RIGHT MAIN** (never descend/land on Aux tanks!).
-2. **Carburetor Heat *(View 4)*:** Monitor **Carb Air Temp (CAT)** closely! Throttling back for descent lowers engine heat and dramatically increases carburetor icing risk. Add Carb Heat as needed to keep CAT out of the icing zone (**+15°C to +25°C**).
+1. **Fuel Selectors:** Confirm **LEFT MAIN / RIGHT MAIN** (never descend/land on Aux tanks!).
+2. **Carburetor Heat:** Monitor **Carb Air Temp (CAT)** closely! Throttling back for descent lowers engine heat and dramatically increases carburetor icing risk. Add Carb Heat as needed to keep CAT out of the icing zone (**+15°C to +25°C**).
 3. **Gradual Power Reduction:**
    - Reduce Throttles slowly—**no more than 2–3" Hg every 1–2 minutes**—down to **~22"–25" Hg**.
    - Keep **Props** at **2,000–2,050 RPM** (or reduce slightly to 1,900 RPM so MP stays ≥ RPM/100).
@@ -415,7 +399,7 @@ Calculate TOD for a gentle **500 FPM** descent (~3 nm per 1,000 ft to lose, plus
 The DC-3 is remarkably slippery when clean and takes real distance to slow down. Start slowing **8–10 nm from the runway**!
 
 | Phase / Distance | Target Speed: **MPH (Knots)** | Power & Prop Setting | Configuration |
-| :--- | :--- | :--- | :--- |
+|:--- |:--- |:--- |:--- |
 | **Downwind / Initial Approach** | **120–125 MPH (105–110 kt)** | ~20–22" Hg / **2,050 RPM** | Flaps UP, Gear UP, Cowl Flaps **TRAIL**, Mixtures **AUTO-RICH**, Boost Pumps **ON** |
 | **Abeam Threshold / Outer Marker** | **110–115 MPH (95–100 kt)** | ~18–20" Hg / **2,050 RPM** | **Landing Gear DOWN** (check 3 green / pressure / **Latch DOWN**), Flaps **¼ (10°–15°)** |
 | **Base Turn** | **100–105 MPH (87–91 kt)** | ~17–19" Hg / **2,050 RPM** | Flaps **½ (20°–25°)** *(max 110 MPH / 95 kt for >½ flaps)* |
@@ -423,26 +407,26 @@ The DC-3 is remarkably slippery when clean and takes real distance to slow down.
 | **Over the Fence (Threshold)** | **85–90 MPH (74–78 kt)** | Smoothly reducing | **Props FULL FORWARD (2,700 RPM)** once landing assured / throttles near idle |
 | **Wheel Landing Touchdown** | **78–82 MPH (68–71 kt)** | **IDLE** | Main wheels touch gently in level attitude |
 
-### Step 7.3: Before Landing Checklist *(Views 4, 5, 6, 8, 9)*
+### Step 7.3: Before Landing Checklist
 1. **Autopilot (Sperry / KAP 140):** **DISENGAGED** (hand-fly the final approach).
-2. **Fuel Selectors *(View 5)*:** **LEFT MAIN / RIGHT MAIN**, Crossfeed **OFF**.
-3. **Fuel Boost Pumps *(View 6)*:** **ON**.
-4. **Mixtures *(View 4)*:** **AUTO-RICH**.
-5. **Superchargers *(View 4)*:** **LOW BLOWER**.
-6. **Cowl Flaps *(View 8)*:** **TRAIL** (never full open on approach—they cause heavy elevator/tail buffet!).
-7. **Landing Gear *(View 9)*:**
+2. **Fuel Selectors:** **LEFT MAIN / RIGHT MAIN**, Crossfeed **OFF**.
+3. **Fuel Boost Pumps:** **ON**.
+4. **Mixtures:** **AUTO-RICH**.
+5. **Superchargers:** **LOW BLOWER**.
+6. **Cowl Flaps:** **TRAIL** (never full open on approach—they cause heavy elevator/tail buffet!).
+7. **Landing Gear:**
    - Move **Gear Lever DOWN** (there is no strict low Vlo on a stock DC-3 with no gear doors, though real crews extend below **140 MPH / 120 kt** for comfort and gear-strut longevity).
    - Confirm **Green Gear-Down Light ON** and hydraulic pressure returns to **850 PSI**.
    - Move **Landing Gear Lever to NEUTRAL** and push the **Gear Safety Latch DOWN (LOCKED)**!
    - *(Note: If you pull throttles back with gear UP, the gear warning horn will blare—confirm gear down and locked, don't just hit the horn cancel button!)*
-8. **Wing Flaps *(View 9)*:** Extend in increments (`¼ → ½ → ¾ → FULL`) below **112 MPH (97 kt)**, returning the **Flap Lever to NEUTRAL** after each increment!
+8. **Wing Flaps:** Extend in increments (`¼ → ½ → ¾ → FULL`) below **112 MPH (97 kt)**, returning the **Flap Lever to NEUTRAL** after each increment!
    - *Important Pitch Cue:* Expect a noticeable **nose-down pitch moment** (or trim change) when dropping gear and flaps—trim it out smoothly.
-9. **Tailwheel Lock *(View 4)*:** **LOCKED!**
+9. **Tailwheel Lock:** **LOCKED!**
    - *Why lock the tailwheel for landing?* Just like takeoff, touching down with an unlocked tailwheel invites a sudden swerve and ground loop the instant the tail comes down. Keep it **LOCKED** until you have slowed to taxi speed and are ready to turn off the runway!
-10. **Landing Lights *(View 6)*:** **ON**.
+10. **Landing Lights:** **ON**.
 11. **Short Final (~300–500 ft AGL):**
-    - **Carb Heat *(View 4)*:** **COLD** (full power available immediately for a go-around).
-    - **Propellers *(View 4)*:** Only advance **FULL FORWARD (2,700 RPM)** on very short final once airspeed is below 90 MPH and throttles are nearly closed (remember anti-backloading—pushing props to 2,700 RPM early at 110 MPH creates huge prop drag and backloads the gearboxes!).
+    - **Carb Heat:** **COLD** (full power available immediately for a go-around).
+    - **Propellers:** Only advance **FULL FORWARD (2,700 RPM)** on very short final once airspeed is below 90 MPH and throttles are nearly closed (remember anti-backloading—pushing props to 2,700 RPM early at 110 MPH creates huge prop drag and backloads the gearboxes!).
 
 ---
 
@@ -472,30 +456,30 @@ The DC-3 is remarkably slippery when clean and takes real distance to slow down.
 5. **Braking:**
    - Apply smooth, equal toe braking only once the tail is down and speed is controlled (balancing brake force with aft yoke so the nose stays high).
 6. **Exiting the Runway:**
-   - Slow to a brisk walk (~10–15 MPH) **before** unlocking the **Tailwheel Lock *(View 4)*** and turning onto the taxiway!
+   - Slow to a brisk walk (~10–15 MPH) **before** unlocking the **Tailwheel Lock** and turning onto the taxiway!
 
 ---
 
 ## Phase 9: After Landing, Cool-Down & Shutdown
 
 ### Step 9.1: After Landing Cleanup *(Clear of Runway)*
-1. **Tailwheel Lock *(View 4)*:** **UNLOCKED** for taxi.
-2. **Wing Flaps *(View 9)*:** Move lever to **UP**; once fully retracted, return lever to **NEUTRAL**.
-3. **Cowl Flaps *(View 8)*:** **FULL OPEN** (maximum cooling airflow on the ground).
-4. **Fuel Boost Pumps *(View 6)*:** **OFF**.
-5. **Carburetor Heat *(View 4)*:** **COLD**.
-6. **Pitot Heat & De-Ice *(View 6)*:** **OFF**.
-7. **Landing Lights *(View 6)*:** **OFF**; **Taxi Light ON** as needed.
+1. **Tailwheel Lock:** **UNLOCKED** for taxi.
+2. **Wing Flaps:** Move lever to **UP**; once fully retracted, return lever to **NEUTRAL**.
+3. **Cowl Flaps:** **FULL OPEN** (maximum cooling airflow on the ground).
+4. **Fuel Boost Pumps:** **OFF**.
+5. **Carburetor Heat:** **COLD**.
+6. **Pitot Heat & De-Ice:** **OFF**.
+7. **Landing Lights:** **OFF**; **Taxi Light ON** as needed.
 8. **Transponder:** **STBY**.
-9. **Trim Tabs *(View 4)*:** Return to neutral.
+9. **Trim Tabs:** Return to neutral.
 
 ### Step 9.2: Parking, Thermal Cool-Down & Shutdown
 1. **Park & Secure:**
-   - Roll straight into your parking spot so the tailwheel aligns, set **Parking Brake *(View 5)*** (verify hydraulic brake pressure ≥ 500 PSI!), and **Lock Tailwheel** if parking in wind.
+   - Roll straight into your parking spot so the tailwheel aligns, set **Parking Brake** (verify hydraulic brake pressure ≥ 500 PSI!), and **Lock Tailwheel** if parking in wind.
 2. **Engine Cool-Down (2–3 Minutes at 800–1,000 RPM):**
    - Let both engines idle at **800–1,000 RPM** with **Cowl Flaps OPEN** until **CHT drops below 150°C** and **Oil Temp stabilizes**.
    - *Why cool down before shutdown?* Cutting off airflow and oil circulation to a scorching-hot radial causes **heat soak**—residual heat boils fuel inside the carburetor/lines (making hot restarts impossible) and bakes oil into sludge inside cylinder guides.
-3. **Avionics & Electrical Load Shedding *(View 6)*:**
+3. **Avionics & Electrical Load Shedding:**
    - **Avionics Master:** **OFF**.
    - **Inverter:** **OFF**.
    - **Taxi / Nav / Interior Lights:** **OFF** (leave **Beacon ON** until props stop!).
@@ -507,14 +491,14 @@ The DC-3 is remarkably slippery when clean and takes real distance to slow down.
 5. **Shutdown Engine #2 (Right):**
    - Pull **Right Mixture Lever** smoothly to **IDLE CUT-OFF**.
    - Once **both propellers come to a complete stop**:
-     - **Left & Right Magnetos *(View 6)*:** **OFF**.
-     - **Master Ignition ("PULL OFF") *(View 6)*:** **PULL OUT (OFF)**.
-6. **Final Cockpit Securing *(Views 4, 5, 6, 8, 9)*:**
-   - **Fuel Tank Selectors *(View 5)*:** **OFF** (Left & Right).
-   - **Cowl Flaps *(View 8)*:** **CLOSED** (keeps rain, dust, and birds' nests out of the cylinders overnight—*open them again on next preflight!*).
-   - **Blue Hydraulic Pump Selector *(View 9)*:** Neutral/Aft as desired.
-   - **Beacon Light *(View 6)*:** **OFF**.
-   - **Master Battery / Ground Power *(View 6)*:** **OFF**.
+     - **Left & Right Magnetos:** **OFF**.
+     - **Master Ignition ("PULL OFF"):** **PULL OUT (OFF)**.
+6. **Final Cockpit Securing:**
+   - **Fuel Tank Selectors:** **OFF** (Left & Right).
+   - **Cowl Flaps:** **CLOSED** (keeps rain, dust, and birds' nests out of the cylinders overnight—*open them again on next preflight!*).
+   - **Blue Hydraulic Pump Selector:** Neutral/Aft as desired.
+   - **Beacon Light:** **OFF**.
+   - **Master Battery / Ground Power:** **OFF**.
 
 ---
 
@@ -523,7 +507,7 @@ The DC-3 is remarkably slippery when clean and takes real distance to slow down.
 ### Power Settings Table
 
 | Flight Phase | Manifold Pressure | Propeller RPM | Mixture | Cowl Flaps | Boost Pumps | Target Airspeed |
-| :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+|:--- |:--- |:--- |:--- |:--- |:--- |:--- |
 | **Idle / Warm-up** | ~12–15" Hg | 800–1,000 | Auto-Rich | **OPEN** | OFF | — |
 | **Takeoff (1 min max)** | **48" Hg** | **2,700** | Auto-Rich | **TRAIL** | **ON** | Rotate **97 MPH (84 kt)** |
 | **Initial Climb (METO)** | **40–42" Hg** | **2,550** | Auto-Rich | **TRAIL** | **ON** (<1,000') | **105–115 MPH (91–100 kt)** |
@@ -537,7 +521,7 @@ The DC-3 is remarkably slippery when clean and takes real distance to slow down.
 ### Airspeed Limitations (MPH & Knots)
 
 | Speed / Limit | MPH (Cockpit ASI) | Knots (KTAS/KIAS) | Notes |
-| :--- | :--- | :--- | :--- |
+|:--- |:--- |:--- |:--- |
 | **$V_{ne}$ (Never Exceed)** | **256 MPH** | 222 kt | Structural limit |
 | **$V_{no}$ (Max Structural Cruise)** | **211 MPH** | 183 kt | Yellow arc start |
 | **$V_{fe}$ (Max Flaps Extended)** | **112 MPH** | 97 kt | Full flaps (10°–15° up to ~130 MPH on some POHs) |
@@ -549,7 +533,7 @@ The DC-3 is remarkably slippery when clean and takes real distance to slow down.
 ### Engine & Systems Operating Limits (R-1830-92)
 
 | Parameter | Minimum | Normal Operating | Maximum Limit |
-| :--- | :--- | :--- | :--- |
+|:--- |:--- |:--- |:--- |
 | **Oil Temperature** | **40°C** (for run-up/takeoff) | **60°C – 85°C** | **100°C** |
 | **Oil Pressure** | **50 PSI** (idle) / **65 PSI** (flight) | **75 – 85 PSI** | **100 PSI** (cold limit) |
 | **Cylinder Head Temp (CHT)** | **100°C** (for takeoff) | **150°C – 205°C** | **232°C** cont. / **260°C** (1 min) |

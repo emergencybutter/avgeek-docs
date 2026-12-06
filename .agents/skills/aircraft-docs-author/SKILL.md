@@ -6,7 +6,7 @@ description: Author a paired set of comprehensive flight simulator documents for
 
 Create two complementary, technically rigorous Markdown guides for any aircraft type and flight simulator mod/add-on:
 
-1. **Master Flight Tutorial** (`<aircraft_slug>_<mod_slug>_tutorial.md`) — A structured, phase-by-phase cockpit manual from Cold & Dark to Shutdown with camera views, checklists, flow diagrams, approach schedules, and operating-limit tables.
+1. **Master Flight Tutorial** (`<aircraft_slug>_<mod_slug>_tutorial.md`) — A structured, phase-by-phase cockpit manual from Cold & Dark to Shutdown with checklists, flow diagrams, approach schedules, and operating-limit tables.
 2. **Storytelling Physics & History Guide** (`<aircraft_slug>_storytelling_guide.md`) — A narrative, first-principles walk through the exact same flight and technical depth, explaining *why* every lever, procedure, and limit obeys physics, interwoven with verified historical anecdotes about the real aircraft.
 
 ---
@@ -35,9 +35,9 @@ Collect verified figures for the exact variant:
 
 ### B. Mod-Specific Details
 Verify what the specific simulation mod actually models differently from the stock aircraft:
-- Custom instrument/camera views (`Ctrl + 1..0` or equivalent).
-- Custom LVars, hardware binding caveats (e.g., Honeycomb switch conflicts), or hidden clickspots (yoke hide, gust locks, safety latches, momentary primer switches).
-- Modeled failures, wear, cold-weather/preheat simulation, oil/hydraulic prerequisites (e.g., hydraulic pump selector needed for autopilot), or replaced switches.
+- Custom LVars, hardware binding caveats (e.g., Honeycomb switch conflicts, throttle detent calibration), or hidden clickspots (yoke hide, gust locks, safety latches, momentary primer switches).
+- Modeled failures, wear, cold-weather/preheat simulation, oil/hydraulic prerequisites (e.g., hydraulic pump selector needed for autopilot), EFB workflows, or replaced switches.
+- **No camera-view bindings:** Do **not** include simulator camera view tables, `Ctrl + 1..0` / `Numpad` presets, or inline `(View X)` / `(Zone X)` references — camera bindings vary too widely across users. Refer to controls by their actual physical cockpit location instead (e.g., *Overhead*, *Center Pedestal*, *Left Sidewall*, *EFB*).
 
 ### C. Verified Historical Facts & Anecdotes (3–6 Stories)
 Fact-check dates, names, tail numbers, production counts, and records via web search:
@@ -64,8 +64,7 @@ Follow this structure for `<aircraft_slug>_<mod_slug>_tutorial.md`:
 1. **Header & Introduction:** Aircraft, powerplant rating, why the aircraft/mod is mechanically distinctive, and scope (Cold & Dark to Shutdown).
 2. **Section 0 — Before You Fly: Mod Orientation & Setup:**
    - Unit/gauge warning in a `> [!IMPORTANT]` callout (if applicable).
-   - **Instrument / Cockpit Views table** (View | Cockpit Area | Key Controls).
-   - Mod switch & hardware notes in a `> [!TIP]` callout.
+   - Mod switch, EFB, & hardware setup notes in a `> [!TIP]` callout (omit user-dependent camera view numbers/tables).
 3. **Flight Profile Overview:** A Mermaid `flowchart LR` summarizing all phases from Cold & Dark to Shutdown. Quote node labels containing special characters or line breaks (e.g., `A["1. Cold & Dark\nHydraulics & Preflight"]`).
 4. **Phases 1–9 (Complete Flight Arc):**
    - Phase 1: Cold & Dark — Safety, Mechanical/Fluid Prep, Cockpit & Electrical Setup
@@ -77,7 +76,7 @@ Follow this structure for `<aircraft_slug>_<mod_slug>_tutorial.md`:
    - Phase 7: Descent & Approach (engine/airframe protection rules, TOD planning, **Approach & Pattern Configuration Table** with speeds/power/config, Before Landing checklist)
    - Phase 8: Landing Technique (why this aircraft is landed this way, step-by-step touchdown & rollout)
    - Phase 9: After Landing, Cool-Down & Shutdown (thermal stabilization, diagnostic shutdown checks, securing)
-   - Pair every critical procedure with a `> [!NOTE]`, `> [!WARNING]`, or `> [!CAUTION]` block explaining *how the real aircraft works* to justify the action.
+   - Pair every critical procedure with a top-level (column 0, never nested inside list bullets) `> [!NOTE]`, `> [!WARNING]`, or `> [!CAUTION]` block explaining *how the real aircraft works* to justify the action.
 5. **Quick-Reference Sheet:**
    - Power Settings Table (Phase | Power | RPM/Prop | Mixture/Fuel | Cooling/Flaps | Pumps/Aux | Target Airspeed)
    - Airspeed Limitations Table ($V$-speeds in primary & secondary units + notes)
@@ -93,12 +92,12 @@ Follow these principles for `<aircraft_slug>_storytelling_guide.md`:
 - **First-principles curiosity:** Write in a warm, conversational, intellectually playful storytelling voice — like an enthusiastic physicist/engineer walking alongside the reader from tarmac to shutdown, poking at levers and asking *"Wait a second — why on earth is this built like THAT?"*
 - **Never gimmicky:** Do not impersonate or name-drop any physicist or break the fourth wall with meta-commentary; let authentic curiosity, crisp analogies, and physical clarity carry the tone.
 - **Zero hand-waving:** Replace "the checklist says so" with actual mechanics — thermodynamics, fluid pressure, angular momentum, aerodynamics, metallurgy, acoustics, and center-of-gravity geometry.
-- **100% Technical Parity (Plus Deeper Physics):** Include **every single** cockpit view, mod quirk, procedural step, speed, power setting, temperature/pressure limit, and reference table from Document 1 — never trade away accuracy for prose. Enrich procedures with genuine physical explanations (e.g., firing-order arithmetic, latent heat of vaporization, differential thermal expansion coefficients, wave-interference acoustic beating, stability/CG geometry, etc.).
+- **100% Technical Parity (Plus Deeper Physics):** Include **every single** mod quirk, procedural step, speed, power setting, temperature/pressure limit, and reference table from Document 1 — never trade away accuracy for prose. Enrich procedures with genuine physical explanations (e.g., firing-order arithmetic, latent heat of vaporization, differential thermal expansion coefficients, wave-interference acoustic beating, stability/CG geometry, etc.).
 
 ### Structure
 1. **Memorable Title, Subtitle & Epigraph:** Hook the reader with a playful, aircraft-specific title and a sharp epigraph contrasting memorizing checklists vs. understanding physics.
 2. **Prologue:** Walk up to the parked aircraft on the tarmac, point out a visible design quirk, and tell the aircraft's origin story, economic/historical impact, and structural philosophy.
-3. **Chapter 0 — Getting Your Bearings:** Unit traps, Duckworks/mod orientation, camera views table, hardware notes.
+3. **Chapter 0 — Getting Your Bearings:** Unit traps, mod orientation, EFB/hardware notes (no numbered camera view tables).
 4. **Chapters 1–9 (Full Flight Narrative):** Follow the complete flight arc in vivid storytelling prose while keeping concrete numbered actions easy to follow in the cockpit.
    - Interleave **3–4 `> **Historical Detour — ...**` callout boxes** placed right where history illuminates the chapter's physics (e.g., extreme cold-weather operations in the Engine Start chapter; lift/overload feats in Takeoff; asymmetric flight or structural toughness in Cruise).
 5. **Pocket Reference ("All the Numbers on One Napkin"):** Complete Power & Configuration Schedule, Airspeed Limits, and Engine & Systems Redlines tables matching Document 1 verbatim.
@@ -109,7 +108,7 @@ Follow these principles for `<aircraft_slug>_storytelling_guide.md`:
 
 Ensure both files render cleanly on **both** GitHub (`github.com`) and **MkDocs Material** (`mkdocs-callouts`, `mdx_truly_sane_lists`, `pymdownx.arithmatex` + KaTeX, Mermaid):
 - **LaTeX / Math Hygiene:** Use `$...$` only for formulas and subscripted symbols (`$V_{mc}$`, `$E = \frac{1}{2}I\omega^2$`). Escape any literal currency dollar signs as `\$` (or write "dollars") so two unescaped `$` never turn prose into math.
-- **Callout Hygiene:** Use standard GitHub alert tags (`> [!NOTE]`, `> [!TIP]`, `> [!IMPORTANT]`, `> [!WARNING]`, `> [!CAUTION]`) in the tutorial and clean blockquotes (`> **Historical Detour — ...**`) in the storytelling guide.
+- **Callout Hygiene:** Place standard GitHub alert tags (`> [!NOTE]`, `> [!TIP]`, `> [!IMPORTANT]`, `> [!WARNING]`, `> [!CAUTION]`) at column 0 with blank lines above and below — never nest them inside list bullets (`- > [...]`). Use clean blockquotes (`> **Historical Detour — ...**`) in the storytelling guide.
 - **Consistency Audit:** Cross-check that every V-speed, power setting, fuel quantity, pressure, and temperature matches across both documents with zero contradictions.
 
 ---
