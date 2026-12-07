@@ -14,6 +14,7 @@ Aviation and flight simulator documentation, cockpit tutorials, and first-princi
 | **Beechcraft Baron 58 / 58P** *(Black Square)* | MSFS 2020 / 2024 | [Storytelling Guide](docs/baron_storytelling_guide.md) | [Flight Tutorial](docs/baron_blacksquare_tutorial.md) |
 | **Piper PA-46-500TP M500** *(FSReborn FSR500)* | MSFS 2020 / 2024 | [Storytelling Guide](docs/m500_storytelling_guide.md) | [Flight Tutorial](docs/m500_fsreborn_tutorial.md) |
 | **Socata / Daher TBM 850** *(Black Square)* | MSFS 2020 / 2024 | [Storytelling Guide](docs/tbm850_storytelling_guide.md) | [Flight Tutorial](docs/tbm850_blacksquare_tutorial.md) |
+| **Pilatus PC-12/47** *(SimWorks Studios)* | MSFS 2020 / 2024 | [Storytelling Guide](docs/pc12_storytelling_guide.md) | [Flight Tutorial](docs/pc12_sws_tutorial.md) |
 | **ATR 72-600 / AT76** *(DeltaWing Simulations)* | X-Plane 12 | [Storytelling Guide](docs/at76_storytelling_guide.md) | [Flight Tutorial](docs/at76_deltawing_tutorial.md) |
 | **Embraer Phenom 300E** *(FSReborn)* | MSFS 2024 | [Storytelling Guide](docs/phenom300e_storytelling_guide.md) | [Flight Tutorial](docs/phenom300e_fsreborn_tutorial.md) |
 | **Dassault Falcon 8X** *(Aerobask)* | X-Plane 12 | [Storytelling Guide](docs/falcon8x_storytelling_guide.md) | [Flight Tutorial](docs/falcon8x_aerobask_tutorial.md) |

@@ -148,6 +148,28 @@ Every aircraft comes as a paired set: a **Storytelling Physics & History Guide**
 
 </div>
 
+### Pilatus PC-12/47 *(SimWorks Studios — MSFS 2020 / 2024)*
+
+<div class="grid cards" markdown>
+
+-   :material-book-open-page-variant:{ .lg .middle } **Storytelling Guide**
+
+    ---
+
+    *"Wait—Why Does This Single-Engine Airplane Have a Pallet Door and a Stick Pusher?"* — PT6A-67B PSI torque math, T-tail stick pusher & ARI physics, 5.75 psid pressurization, and Royal Flying Doctor Service history.
+
+    [:octicons-arrow-right-24: Read Storytelling Guide](pc12_storytelling_guide.md)
+
+-   :material-clipboard-check-outline:{ .lg .middle } **Master Flight Tutorial**
+
+    ---
+
+    SimWorks Studios PC-12/47 guide—4- vs. 5-blade variants, strict `GEN 1 → GEN 2` startup, stick pusher preflight test, KFC 325 / KAS 297C / EFIS 50, `40°` Fowler flap landings, and full PT6A-67B limits.
+
+    [:octicons-arrow-right-24: Read Flight Tutorial](pc12_sws_tutorial.md)
+
+</div>
+
 ### ATR 72-600 / AT76 *(DeltaWing Simulations — X-Plane 12)*
 
 <div class="grid cards" markdown>
