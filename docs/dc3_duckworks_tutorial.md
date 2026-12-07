@@ -47,15 +47,19 @@ Before touching a single electrical switch, a DC-3 crew inspects the mechanical 
 1. **Parking Brake:** Verify **SET** (pull the red parking brake knob on the lower pedestal out while depressing toe brakes, or verify it is pulled out).
 2. **Landing Gear Lever:** Verify **NEUTRAL** (or DOWN if on ground per local SOP, with latch engaged) and verify the **Landing Gear Safety Latch** (red latch handle on the floor by the pilot's right hip) is **DOWN / LOCKED**.
 3. **Wing Flap Lever:** Verify **NEUTRAL** (flaps UP).
-4. **Manual Hydraulic Hand Pump & Pressure Check:**
+4. **Manual Hydraulic Hand Pump, Star Valve & Pressure Check:**
    - Check the **Main Hydraulic Pressure** gauge and **Brake Pressure** accumulator gauge on the right side of the cockpit.
-   - If hydraulic pressure is below **500–600 PSI**, pump the **Hydraulic Hand Pump** (between the seats) until pressure builds into the green arc (**600–850 PSI**).
+   - If hydraulic pressure is below **500–600 PSI**:
+     1. **OPEN** the **Hand Pump Shutoff Valve ("Star Valve")** — the red star-shaped wheel valve on the hydraulic control panel wall beside the hand pump.
+     2. Pump the **Hydraulic Hand Pump** (between the seats) up and down (~6+ strokes) until pressure builds solidly into the green arc (**600–850 PSI**) — you will also see the red fluid-level marker drop in the hydraulic reservoir sight glass as fluid moves into the accumulator.
+     3. **CLOSE** the **Star Valve** once pressure is charged so the accumulator is isolated again for normal engine-driven operation.
 5. **Engine Hydraulic Pump Selector (Blue Lever, behind/right of pedestal):** Verify accessible—you will verify it **FORWARD** before flight (critical for the autopilot in Duckworks).
 
 > [!NOTE]
 > **Why It Matters — The Real DC-3 Hydraulic System:**
 > The DC-3 uses a single **open-center hydraulic system** operating at **650–850 PSI** (regulated by a pressure unloading valve). It powers almost everything heavy on the aircraft: **landing gear, wing flaps, cowl flaps, wheel brakes, windshield wipers, and the Sperry Gyro-Pilot**.
 > - **Why check pressure BEFORE start?** The DC-3's parking brake is *not* a mechanical ratchet cable—it is a hydraulic check valve that traps brake-line pressure from the **brake accumulator**! If hydraulic pressure bleeds down overnight, your "set" parking brake has zero holding force, and the plane will roll forward the moment an engine catches.
+> - **Why open (and re-close) the "Star Valve"?** The Hand Pump Shutoff Valve (nicknamed the **Star Valve** for its star-shaped wheel) connects the manual hand pump to the **pressure accumulator**. On real DC-3s it is kept **CLOSED** (and often safety-wired closed) in normal flight to lock the accumulator out of the hand-pump circuit; you open it to manually charge the accumulator with engines off, then close it again once pressure is built.
 > - **Why the Gear Safety Latch?** The DC-3 has no modern squat-switch electronic interlock on the gear handle itself. The floor-mounted **safety latch** physically blocks the hydraulic gear lever from being pushed to UP on the ground—and engages mechanical down-locks (bungees/pins) on the main gear struts.
 > - **Why NEUTRAL for Gear & Flap Handles?** The DC-3 uses selector valves that must be returned to **NEUTRAL** once travel finishes. Leaving a valve in UP or DOWN keeps the system pressurized against the end stops or allows fluid to bypass back to the reservoir, bleeding off pressure needed for brakes and other systems.
 

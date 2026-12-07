@@ -100,6 +100,28 @@ Every aircraft comes as a paired set: a **Storytelling Physics & History Guide**
 
 </div>
 
+### Lancair Legacy RG / Turbo / StarHawk *(Flysimware — MSFS 2024)*
+
+<div class="grid cards" markdown>
+
+-   :material-book-open-page-variant:{ .lg .middle } **Storytelling Guide**
+
+    ---
+
+    *"The Carbon Bullet from Redmond"* — Carbon-fiber laminar-flow aerodynamics, IO-550-N & TSIO-550 speed physics, free-castering nosewheel handling, CAFÉ Foundation benchmarks, and Reno Sport Class racing legends.
+
+    [:octicons-arrow-right-24: Read Storytelling Guide](lancair_legacy_storytelling_guide.md)
+
+-   :material-clipboard-check-outline:{ .lg .middle } **Master Flight Tutorial**
+
+    ---
+
+    Flysimware Lancair Legacy (v0.4.9 TrueSim) manual—all 36 Glass/Analog/StarHawk variations, illuminated blown-fuse drawer, integrated hardware bindings, 274 KIAS speedbrakes, canopy seal checks, and full limits.
+
+    [:octicons-arrow-right-24: Read Flight Tutorial](lancair_legacy_flysimware_tutorial.md)
+
+</div>
+
 ---
 
 ## Turboprops
@@ -215,6 +237,28 @@ Every aircraft comes as a paired set: a **Storytelling Physics & History Guide**
     FSReborn Phenom 300E (MSFS 2024) manual—temperature-aware single-point refueling, walk-around covers/FBO builder, Prodigy Touch G3000, throttle detents, trailing-link landings, and EMB-505 limits.
 
     [:octicons-arrow-right-24: Read Flight Tutorial](phenom300e_fsreborn_tutorial.md)
+
+</div>
+
+### Gates Learjet 35A *(Flysimware — MSFS 2020 / 2024)*
+
+<div class="grid cards" markdown>
+
+-   :material-book-open-page-variant:{ .lg .middle } **Storytelling Guide**
+
+    ---
+
+    *"The Swiss Fighter Wing in a Business Suit"* — TFE731-2-2B geared turbofans, tip-tank CG & wing-bending relief, Mach Trim & Dual Yaw Dampers, Bill Lear's FFA P-16 lineage, Arnold Palmer's world record, and USAF C-21A ops.
+
+    [:octicons-arrow-right-24: Read Storytelling Guide](lj35a_storytelling_guide.md)
+
+-   :material-clipboard-check-outline:{ .lg .middle } **Master Flight Tutorial**
+
+    ---
+
+    Flysimware Learjet 35A (MSFS 2024 v0.4.1 TrueSim) manual—179 circuit breakers, Hydraulic System V2, Jet FC-200 autopilot, `STEER LOCK`, Dee Howard TR-4000 reversers, tip/fuselage fuel transfer, and FL450 / M0.81 limits.
+
+    [:octicons-arrow-right-24: Read Flight Tutorial](lj35a_flysimware_tutorial.md)
 
 </div>
 
