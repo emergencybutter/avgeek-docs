@@ -6,6 +6,24 @@ Every aircraft comes as a paired set: a **Storytelling Physics & History Guide**
 
 ---
 
+## Books
+
+### Sixteen Tons of Aluminum Hanging on Invisible Air *(Applied Aerodynamics & Aeronautical Engineering for Pilots)*
+
+<div class="grid cards" markdown>
+
+-   :material-bookshelf:{ .lg .middle } **Read the Book — Preface & 10 Chapters**
+
+    ---
+
+    A 10-chapter, first-principles storytelling textbook linking applied aerodynamics and aeronautical engineering directly to real flying operations—from atmosphere, circulation, drag curves, and propulsion to stability, $V_{MC}$ asymmetry, transonic Mach tuck, $V\text{--}n$ load envelopes, and approach hazards. Includes **29 reproducible MSFS & X-Plane desktop simulator lab experiments**.
+
+    [:octicons-arrow-right-24: Open Preface & Table of Contents](applied_aerodynamics/index.md)
+
+</div>
+
+---
+
 ## Classic Vintage
 
 ### Douglas DC-3 *(Duckworks Improvement Mod — MSFS 2020 / 2024)*

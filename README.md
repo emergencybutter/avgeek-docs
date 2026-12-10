@@ -4,6 +4,12 @@ Aviation and flight simulator documentation, cockpit tutorials, and first-princi
 
 **Read online (GitHub Pages):** https://emergencybutter.github.io/avgeek-docs/
 
+## Books
+
+| Book | Format | Read in Repo | Read Online |
+| :--- | :--- | :--- | :--- |
+| **Sixteen Tons of Aluminum Hanging on Invisible Air** *(Applied Aerodynamics & Aeronautical Engineering for Pilots)* | 10 Chapters + 29 Desktop Sim Labs | [Preface & Contents](docs/applied_aerodynamics/index.md) | [GitHub Pages](https://emergencybutter.github.io/avgeek-docs/applied_aerodynamics/) |
+
 ## Aircraft Guides
 
 | Aircraft & Add-On | Simulator | Storytelling Guide | Master Flight Tutorial |

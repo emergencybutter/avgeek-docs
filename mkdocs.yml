@@ -75,6 +75,18 @@ extra_css:
 
 nav:
   - Home: index.md
+  - Applied Aerodynamics (Book):
+      - Preface & Contents: applied_aerodynamics/index.md
+      - "Ch 1: The Ocean of Air": applied_aerodynamics/ch01_atmosphere_and_airspeed.md
+      - "Ch 2: How Wings Really Hold Up an Airplane": applied_aerodynamics/ch02_lift_circulation_and_stall.md
+      - "Ch 3: The Price of Staying Aloft": applied_aerodynamics/ch03_drag_power_and_backside.md
+      - "Ch 4: Trading Altitude, Speed, and Fuel": applied_aerodynamics/ch04_takeoff_climb_and_energy.md
+      - "Ch 5: Spinning Air and Burning Kerosene": applied_aerodynamics/ch05_propellers_turboprops_and_jets.md
+      - "Ch 6: Stability, Control & CG": applied_aerodynamics/ch06_stability_control_and_cg.md
+      - "Ch 7: When Half Your Engines Quit": applied_aerodynamics/ch07_multiengine_asymmetry.md
+      - "Ch 8: The Sound Barrier Next Door": applied_aerodynamics/ch08_high_speed_transonic.md
+      - "Ch 9: Bending Aluminum Without Breaking It": applied_aerodynamics/ch09_maneuvering_vg_and_loads.md
+      - "Ch 10: Meeting the Pavement & Weather": applied_aerodynamics/ch10_approach_landing_and_weather.md
   - Douglas DC-3 (Duckworks — MSFS):
       - Storytelling Guide: dc3_storytelling_guide.md
       - Master Flight Tutorial: dc3_duckworks_tutorial.md
