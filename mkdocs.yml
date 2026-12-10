@@ -108,12 +108,18 @@ nav:
   - Gates Learjet 35A (Flysimware — MSFS):
       - Storytelling Guide: lj35a_storytelling_guide.md
       - Master Flight Tutorial: lj35a_flysimware_tutorial.md
+  - Embraer Praetor 600 (Working Title — MSFS 2024):
+      - Storytelling Guide: praetor600_storytelling_guide.md
+      - Master Flight Tutorial: praetor600_workingtitle_tutorial.md
   - Dassault Falcon 8X (Aerobask — X-Plane 12):
       - Storytelling Guide: falcon8x_storytelling_guide.md
       - Master Flight Tutorial: falcon8x_aerobask_tutorial.md
   - Boeing 737 MAX 8 (iFly — MSFS):
       - Storytelling Guide: b737max_storytelling_guide.md
       - Master Flight Tutorial: b737max_ifly_tutorial.md
+  - Airbus A300-600R / RF (iniBuilds — MSFS):
+      - Storytelling Guide: a300_storytelling_guide.md
+      - Master Flight Tutorial: a300_inibuilds_tutorial.md
   - Airbus A380-842 (FlyByWire A380X — MSFS):
       - Storytelling Guide: a380_storytelling_guide.md
       - Master Flight Tutorial: a380_flybywire_tutorial.md

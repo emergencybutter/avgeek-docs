@@ -19,8 +19,10 @@ Aviation and flight simulator documentation, cockpit tutorials, and first-princi
 | **ATR 72-600 / AT76** *(DeltaWing Simulations)* | X-Plane 12 | [Storytelling Guide](docs/at76_storytelling_guide.md) | [Flight Tutorial](docs/at76_deltawing_tutorial.md) |
 | **Embraer Phenom 300E** *(FSReborn)* | MSFS 2024 | [Storytelling Guide](docs/phenom300e_storytelling_guide.md) | [Flight Tutorial](docs/phenom300e_fsreborn_tutorial.md) |
 | **Gates Learjet 35A** *(Flysimware)* | MSFS 2020 / 2024 | [Storytelling Guide](docs/lj35a_storytelling_guide.md) | [Flight Tutorial](docs/lj35a_flysimware_tutorial.md) |
+| **Embraer Praetor 600** *(Working Title / Expert Series 03)* | MSFS 2024 | [Storytelling Guide](docs/praetor600_storytelling_guide.md) | [Flight Tutorial](docs/praetor600_workingtitle_tutorial.md) |
 | **Dassault Falcon 8X** *(Aerobask)* | X-Plane 12 | [Storytelling Guide](docs/falcon8x_storytelling_guide.md) | [Flight Tutorial](docs/falcon8x_aerobask_tutorial.md) |
 | **Boeing 737 MAX 8** *(iFly 737 MAX8)* | MSFS 2020 / 2024 | [Storytelling Guide](docs/b737max_storytelling_guide.md) | [Flight Tutorial](docs/b737max_ifly_tutorial.md) |
+| **Airbus A300-600R / RF** *(iniBuilds)* | MSFS 2020 / 2024 | [Storytelling Guide](docs/a300_storytelling_guide.md) | [Flight Tutorial](docs/a300_inibuilds_tutorial.md) |
 | **Airbus A380-842** *(FlyByWire A380X)* | MSFS 2020 / 2024 | [Storytelling Guide](docs/a380_storytelling_guide.md) | [Flight Tutorial](docs/a380_flybywire_tutorial.md) |
 
 ## Authoring Skill

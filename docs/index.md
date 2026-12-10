@@ -262,6 +262,28 @@ Every aircraft comes as a paired set: a **Storytelling Physics & History Guide**
 
 </div>
 
+### Embraer Praetor 600 *(Working Title / Expert Series 03 — MSFS 2024)*
+
+<div class="grid cards" markdown>
+
+-   :material-book-open-page-variant:{ .lg .middle } **Storytelling Guide**
+
+    ---
+
+    *"The Magistrate in the Stratosphere"* — Stage-by-stage HTF7500E thermodynamics, closed-loop sidestick fly-by-wire & Active Turbulence Reduction, 9.73 psid FL450 pressurization, and London City 5.5° steep approaches.
+
+    [:octicons-arrow-right-24: Read Storytelling Guide](praetor600_storytelling_guide.md)
+
+-   :material-clipboard-check-outline:{ .lg .middle } **Master Flight Tutorial**
+
+    ---
+
+    Working Title Expert Series 03 manual—Collins Pro Line Fusion 4-AFD flight deck & SVS HUD, ventral aux fuel pressurization, IRS drift & satellite GPS physics, TCS trim, and full EMB-550 limits.
+
+    [:octicons-arrow-right-24: Read Flight Tutorial](praetor600_workingtitle_tutorial.md)
+
+</div>
+
 ### Dassault Falcon 8X *(Aerobask — X-Plane 12)*
 
 <div class="grid cards" markdown>
@@ -307,6 +329,28 @@ Every aircraft comes as a paired set: a **Storytelling Physics & History Guide**
     Complete iFly 737 MAX8 guide—dual EFB/SimBrief setup, magenta throttle-sync arc, Collins 15.1" flight deck & HUD, FAA AD 2023-17197 anti-ice limit, LNAV/VNAV/MCP ops, autoland, and LEAP-1B limits.
 
     [:octicons-arrow-right-24: Read Flight Tutorial](b737max_ifly_tutorial.md)
+
+</div>
+
+### Airbus A300-600R / RF *(iniBuilds — MSFS 2020 / 2024)*
+
+<div class="grid cards" markdown>
+
+-   :material-book-open-page-variant:{ .lg .middle } **Storytelling Guide**
+
+    ---
+
+    *"Wait — Why Does This Airbus Have a Yoke, Moving Throttles, and Five Tonnes of Fuel in Its Tail?"* — Twin GE CF6 / PW4158 widebody physics, hydro-mechanical yoke controls, Trim Tank CG magic, and Airbus's 1972 origin story.
+
+    [:octicons-arrow-right-24: Read Storytelling Guide](a300_storytelling_guide.md)
+
+-   :material-clipboard-check-outline:{ .lg .middle } **Master Flight Tutorial**
+
+    ---
+
+    iniBuilds A300-600R / Freighter guide—overhead `PITCH TRIM`/`YAW DAMPER`/`ATS` levers, Thrust Rating Panel (`TO`/`FLEX`/`CL`), `PROFILE` VNAV, early two-CRT ECAM, IDC/FMS, CAT III autoland, and GE/PW limits.
+
+    [:octicons-arrow-right-24: Read Flight Tutorial](a300_inibuilds_tutorial.md)
 
 </div>
 

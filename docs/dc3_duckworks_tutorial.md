@@ -355,18 +355,52 @@ Never chop power the instant you reach cruise altitude—the DC-3 is a heavy dra
 
 > [!IMPORTANT]
 > **Duckworks Prerequisite (Both Classic & Retrofit):**
-> Before engaging **either** autopilot, verify the **Blue Engine Hydraulic Pump Selector Lever** is pushed **FORWARD**! If it is aft, the autopilot will immediately disconnect or refuse to engage.
+> Before engaging **either** autopilot, move the **Blue Engine Hydraulic Pump Selector Lever** (behind and to the right of the pilot's seat) to **FORWARD**: click once to **unlock / pull the handle out**, move it **FORWARD** into the **Gyro-Pilot** position, and lock/seat it. If it stays aft, hydraulic pressure never reaches the autopilot servo loop and the autopilot will refuse to engage or immediately disconnect.
 
 #### Option A: Classic Cockpit — Sperry A-3 Gyro-Pilot
-The Sperry A-3 is a marvel of 1930s engineering: **vacuum-driven gyroscopes** sense pitch, roll, and heading errors, and open tiny air-oil valves that move **hydraulic servo pistons** connected directly to the control cables!
-1. **Hand-fly and Trim Completely First:** Level off, set cruise power, and trim the aircraft so it flies hands-off on your desired heading and altitude.
-2. **Check Suction & Hydraulics:** Vacuum **4.0–5.0" Hg**, Hydraulic Pressure **650–850 PSI**, Blue Hydraulic Lever **FORWARD**.
-3. **Align & Uncage Sperry Cards:** Ensure the Sperry **Directional Gyro (top rudder card)** matches your magnetic compass heading, and the **Bank & Climb Gyro (bottom horizon)** is level.
-4. **Engage the Sperry Master Valve / Switch:** Turn the **Gyro-Pilot Master Lever/Knob** ON (on the pedestal/Sperry console). The autopilot now holds current pitch, bank, and heading.
-5. **Flying with the Sperry:**
-   - **Pitch (Altitude Control):** The Sperry has *no* modern altitude hold—it holds **pitch attitude**. Turn the **Elevator (Pitch) knob** in tiny increments to null the Vertical Speed Indicator (VSI) to 0 FPM. Re-check periodically as fuel burns off and weight shifts!
-   - **Turns & Heading Changes:** Turn the **Rudder (Heading) knob** to your new heading (or gently dial a small **Bank/Aileron** angle toward the new heading—e.g. 15°—and let the heading card capture/roll out, then recenter bank depending on the exact MSFS Sperry mode).
-   - **Gyro Precession:** Every 15–20 minutes, compare the gyro compass to your magnetic whiskey compass and correct drift.
+
+The **Sperry A-3** is a 1930s **pneumatic-hydraulic** autopilot with **zero electronics** (electricity powers only its dial lights). Understanding its four mechanical pieces makes it effortless—and genuinely fun—to fly:
+
+- **Vacuum Gyros & Air Pick-Offs:** Engine-driven vacuum pumps (**4.0–5.0" Hg**) spin two brass gyroscopes: the **Directional Gyro** (left window) and the **Bank & Climb Gyro** (right window). When the DC-3 drifts off reference, a tiny slotted shutter (**air pick-off**) uncovers one vacuum port more than its twin.
+- **Air Relays → Balanced Oil Valves → Hydraulic Servos:** That suction imbalance moves a leather diaphragm, sliding a **balanced oil valve** that routes regulated hydraulic oil (**~100–200 PSI**, stepped down from the 650–850 PSI main system) into three hydraulic servo cylinders clamped directly to the **rudder, aileron, and elevator cables**.
+- **Mechanical Follow-Up Cables:** Braided cables link each servo piston back to its air pick-off housing, centering the valve in proportion to surface travel so the aircraft corrects smoothly without oscillating.
+- **Three Servo Speed Control Valves (`RUD`, `AIL`, `ELEV`):** Needle valves beneath the Sperry unit throttle oil flow to each servo—dial them back in choppy turbulence for a softer ride, or open them slightly in smooth air for crisper tracking.
+
+##### Sperry A-3 Controls at a Glance
+
+| Control | Location | What It Does |
+| :--- | :--- | :--- |
+| **Blue Engine Hyd. Pump Selector** | Behind pilot's right shoulder | Unlock → push **FORWARD** → lock to supply hydraulic oil to the Sperry circuit |
+| **Gyro-Pilot Master Lever / Valve** | Center pedestal / base of Sperry | **ON** closes the hydraulic bypass to engage servos; **OFF** opens bypass for free manual flight |
+| **Directional Gyro (Left Window)** | Sperry center console | **Lower card** = actual gyro heading (synced via caging knob); **Upper card** = desired heading |
+| **`RUD` Knob** | Above/on Directional Gyro | Rotates the **upper desired heading card** (in MSFS/Duckworks, clicking the top `RUD` knob toggles Heading Hold while turning adjusts target heading) |
+| **Bank & Climb Gyro (Right Window)** | Sperry center console | Artificial horizon showing bank angle and a **pitch reference index** on the right margin |
+| **`AIL` (Bank) Knob** | Below Bank & Climb horizon | Commands wing bank angle (`0°` wings level, or `15°–30°` left/right for coordinated turns) |
+| **`ELEV` (Pitch) Knob** | Side of Bank & Climb horizon | Tilts pitch reference up (`+`) or down (`-`) — holds **pitch attitude, NOT altitude** |
+
+##### Step-by-Step Sperry A-3 Operation
+
+1. **Simulator Prerequisite:** Confirm MSFS **Auto-Rudder** assistance is **OFF** (the Sperry drives rudder and aileron axes independently).
+2. **Hand-Fly & Trim Completely First:** Level off, set cruise power, and trim elevator, rudder, and aileron until the DC-3 flies **hands-off** on your desired heading and altitude.
+3. **Check Suction & Hydraulics:** Verify **Vacuum `4.0–5.0" Hg`**, **Hydraulic Pressure `650–850 PSI`**, and the **Blue Hydraulic Pump Selector Lever** locked **FORWARD**.
+4. **Uncage & Match Both Gyro Cards Before Engaging:**
+   - Confirm both Sperry gyros are **UNCAGED**.
+   - Sync the **lower Directional Gyro card** to your magnetic whiskey compass.
+   - Rotate the **`RUD` knob** until the **upper desired card matches the lower actual card** — engaging with mismatched cards causes an abrupt yaw as the rudder servo chases the old heading!
+   - Confirm the **Bank & Climb horizon** sits **wings level (`0°`)** with neutral pitch index.
+5. **Engage the Master Lever:** Move the **Gyro-Pilot Master Lever / Switch ON** (and click `RUD` if required in your MSFS interaction mode to engage Heading Hold).
+6. **Holding Altitude (Pitch-Attitude Flying):**
+   - The Sperry has **no barometric altitude hold**—it holds a fixed **pitch angle**.
+   - Watch your Vertical Speed Indicator (VSI) and nudge the **`ELEV` knob** in tiny increments (`+` nose up / `-` nose down) until VSI sits at **0 FPM**.
+   - Re-check every 10–15 minutes: as fuel burns off and the aircraft lightens, the same pitch attitude slowly creeps into a gentle climb.
+7. **Making Heading Changes & Coordinated Turns:**
+   - **Small Course Tweaks (±2°–10°):** Gently turn the **`RUD` knob** left or right to nudge the nose onto a VOR radial, NDB bearing, or crosswind heading correction.
+   - **Standard Turns (15°–180°):** Dial your new target heading on the upper card with **`RUD`**, *and* smoothly dial **15°–25° of bank** in the same direction with the **`AIL` knob** so the turn stays coordinated instead of skidding flat on rudder alone. Lead your rollout by **~5°–10°** and return **`AIL` strictly to `0°` (wings level)**—leaving even a tiny bank dialed in forces the rudder servo to fight the tilted wings in a constant sideslip!
+8. **Climbing & Descending on the Sperry:**
+   - **Climb:** Set **36" Hg / 2,350 RPM**, trim near **120 MPH (105 kt)**, engage the Sperry, and adjust **`ELEV`** smoothly to hold **120 MPH** (nudge slightly nose-down as air thins with altitude).
+   - **Descent:** Reduce power gently per the Anti-Backloading Rule (**22–25" Hg / 1,900–2,050 RPM**), then dial **`ELEV`** slightly nose-down to hold **500–700 FPM** at **150–160 MPH (130–140 kt)**.
+9. **Correct Gyro Precession Every 15–20 Minutes:** Compare the lower Sperry Directional Gyro card to your magnetic whiskey compass during straight, unaccelerated flight and re-sync drift (disengage momentarily if making a large correction so the airplane doesn't swerve).
+10. **Clean Disengagement (Before Final Approach):** Never flip the Sperry OFF mid-turn or under heavy out-of-trim load. First center **`AIL` to wings level**, stabilize pitch and speed, rest a light hand on the yoke, and switch the **Gyro-Pilot Master Lever OFF**—opening the hydraulic bypass cleanly back to manual flight.
 
 #### Option B: Retrofit Cockpit — KAP 140 & GNS 530/430
 1. Verify **Blue Hydraulic Lever** is **FORWARD** and **Avionics Master** is **ON**.
