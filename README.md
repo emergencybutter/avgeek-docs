@@ -11,6 +11,7 @@ Aviation and flight simulator documentation, cockpit tutorials, and first-princi
 | :--- | :--- | :--- | :--- | :--- |
 | **Sixteen Tons of Aluminum Hanging on Invisible Air** *(Applied Aerodynamics & Aeronautical Engineering for Pilots)* | 10 Chapters + 29 Desktop Sim Labs | [Preface & Contents](docs/books/applied_aerodynamics/index.md) | [GitHub Pages](https://emergencybutter.github.io/avgeek-docs/books/applied_aerodynamics/) | [Download EPUB](https://emergencybutter.github.io/avgeek-docs/epubs/books/applied_aerodynamics.epub) |
 | **The Invisible Ocean** *(A Curious Person's Guide to Flight — inspired by John D. Anderson Jr.'s* Introduction to Flight*)* | 9 Chapters + Prologue, Epilogue & 9 Cockpit Labs | [Preface & Contents](docs/books/the_invisible_ocean/index.md) | [GitHub Pages](https://emergencybutter.github.io/avgeek-docs/books/the_invisible_ocean/) | [Download EPUB](https://emergencybutter.github.io/avgeek-docs/epubs/books/the_invisible_ocean.epub) |
+| **The Fire in the Tube** *(How a Jet Engine Really Works — inspired by Rolls-Royce's* The Jet Engine*)* | 10 Chapters + Preface & 10-Lab Flight-Test Manual | [Preface & Contents](docs/books/the_fire_in_the_tube/index.md) | [GitHub Pages](https://emergencybutter.github.io/avgeek-docs/books/the_fire_in_the_tube/) | [Download EPUB](https://emergencybutter.github.io/avgeek-docs/epubs/books/the_fire_in_the_tube.epub) |
 
 ## Aircraft Guides (`docs/guides/`)
 

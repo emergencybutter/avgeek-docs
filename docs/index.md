@@ -38,6 +38,20 @@ Every book and guide is also available as a downloadable **EPUB 3** e-book — b
 
 </div>
 
+### The Fire in the Tube *(How a Jet Engine Really Works)*
+
+<div class="grid cards" markdown>
+
+-   :material-bookshelf:{ .lg .middle } **Read the Book — Preface, 10 Chapters & Flight-Test Manual**
+
+    ---
+
+    Inspired by Rolls-Royce's classic *The Jet Engine*, told from first principles in a vivid storytelling style—walking from the intake lip and multi-spool compressors through hurricane combustors, single-crystal cooled turbines, Mach-diamond nozzles, high-bypass turbofans, FADEC plumbing, hot/hung starts, and flat-rated performance. Includes **10 hands-on desktop simulator Flight-Test Labs**.
+
+    [:octicons-arrow-right-24: Open Preface & Table of Contents](books/the_fire_in_the_tube/index.md) &nbsp;·&nbsp; [:material-book-arrow-down: Download EPUB](epubs/books/the_fire_in_the_tube.epub)
+
+</div>
+
 ---
 
 ## Classic Vintage

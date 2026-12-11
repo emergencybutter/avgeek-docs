@@ -101,6 +101,19 @@ nav:
           - "Ch 8: Throwing Stuff Backward": books/the_invisible_ocean/ch08_propulsion.md
           - "Ch 9: Throwing Yourself at the Ground": books/the_invisible_ocean/ch09_astronautics.md
           - "Epilogue & Simulator Lab Index": books/the_invisible_ocean/ch10_epilogue_and_sim_index.md
+      - "The Fire in the Tube (The Jet Engine)":
+          - Preface & Contents: books/the_fire_in_the_tube/index.md
+          - "Ch 1: The Balloon That Never Deflates": books/the_fire_in_the_tube/ch01_the_balloon_that_never_deflates.md
+          - "Ch 2: Catching the Wind": books/the_fire_in_the_tube/ch02_catching_the_wind.md
+          - "Ch 3: Pushing Air Uphill": books/the_fire_in_the_tube/ch03_pushing_air_uphill.md
+          - "Ch 4: Lighting a Match in a Hurricane": books/the_fire_in_the_tube/ch04_lighting_a_match_in_a_hurricane.md
+          - "Ch 5: Metal That Refuses to Melt": books/the_fire_in_the_tube/ch05_metal_that_refuses_to_melt.md
+          - "Ch 6: The Art of Letting Go": books/the_fire_in_the_tube/ch06_the_art_of_letting_go.md
+          - "Ch 7: Why Big and Lazy Wins": books/the_fire_in_the_tube/ch07_why_big_and_lazy_wins.md
+          - "Ch 8: The Secret Plumbing": books/the_fire_in_the_tube/ch08_the_secret_plumbing.md
+          - "Ch 9: Waking the Sleeping Dragon": books/the_fire_in_the_tube/ch09_waking_the_sleeping_dragon.md
+          - "Ch 10: Thin Air, Hot Days & FL380": books/the_fire_in_the_tube/ch10_thin_air_hot_days_and_the_sky.md
+          - "Ch 11: Desktop Flight-Test Manual": books/the_fire_in_the_tube/ch11_desktop_flight_test_manual.md
   - Guides:
       - Douglas DC-3 (Duckworks — MSFS):
           - Storytelling Guide: guides/dc3_storytelling_guide.md

@@ -11,6 +11,7 @@ Every EPUB is generated automatically from the Markdown sources in `docs/books/`
 | Book | Chapters | Online | EPUB Download |
 | :--- | :--- | :--- | :--- |
 | **Sixteen Tons of Aluminum Hanging on Invisible Air** *(Applied Aerodynamics & Aeronautical Engineering for Pilots)* | 10 chapters | [Read Online](books/applied_aerodynamics/index.md) | [:material-book-arrow-down: Download EPUB](epubs/books/applied_aerodynamics.epub) |
+| **The Fire in the Tube** *(How a Jet Engine Really Works—From First Principles to Your Desktop Cockpit)* | 11 chapters | [Read Online](books/the_fire_in_the_tube/index.md) | [:material-book-arrow-down: Download EPUB](epubs/books/the_fire_in_the_tube.epub) |
 | **The Invisible Ocean** *(A Curious Person's Guide to Flight)* | 10 chapters | [Read Online](books/the_invisible_ocean/index.md) | [:material-book-arrow-down: Download EPUB](epubs/books/the_invisible_ocean.epub) |
 
 ---
