@@ -29,8 +29,20 @@ jobs:
           cache: pip
           cache-dependency-path: requirements-docs.txt
 
-      - name: Install dependencies
+      - name: Install Pandoc for EPUB export
+        run: sudo apt-get update && sudo apt-get install -y pandoc
+
+      - name: Install Python dependencies
         run: pip install -r requirements-docs.txt
+
+      - name: Build EPUB 3 exports for all books and guides
+        run: python3 scripts/build_epubs.py --output-dir docs/epubs
+
+      - name: Upload EPUB bundle artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: avgeek-docs-epubs
+          path: docs/epubs
 
       - name: Configure Pages
         uses: actions/configure-pages@v5

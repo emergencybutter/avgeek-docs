@@ -1,6 +1,8 @@
 # Sixteen Tons of Aluminum Hanging on Invisible Air
 ### Applied Aerodynamics & Aeronautical Engineering for Pilots
 
+> [:material-book-arrow-down: Download Complete Book (EPUB)](../../epubs/books/applied_aerodynamics.epub)
+
 > *Knowing the name of a V-speed is not the same thing as knowing what the air is doing to your wing. The sky does not read checklists, and it does not care how neatly you memorized a flashcard. It cares about momentum, pressure gradients, viscosity, angular momentum, and energy—and the moment you actually see those invisible forces, every lever in the cockpit stops feeling like magic and starts feeling like an extension of your own hands.*
 
 ---

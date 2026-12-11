@@ -75,63 +75,78 @@ extra_css:
 
 nav:
   - Home: index.md
-  - Applied Aerodynamics (Book):
-      - Preface & Contents: applied_aerodynamics/index.md
-      - "Ch 1: The Ocean of Air": applied_aerodynamics/ch01_atmosphere_and_airspeed.md
-      - "Ch 2: How Wings Really Hold Up an Airplane": applied_aerodynamics/ch02_lift_circulation_and_stall.md
-      - "Ch 3: The Price of Staying Aloft": applied_aerodynamics/ch03_drag_power_and_backside.md
-      - "Ch 4: Trading Altitude, Speed, and Fuel": applied_aerodynamics/ch04_takeoff_climb_and_energy.md
-      - "Ch 5: Spinning Air and Burning Kerosene": applied_aerodynamics/ch05_propellers_turboprops_and_jets.md
-      - "Ch 6: Stability, Control & CG": applied_aerodynamics/ch06_stability_control_and_cg.md
-      - "Ch 7: When Half Your Engines Quit": applied_aerodynamics/ch07_multiengine_asymmetry.md
-      - "Ch 8: The Sound Barrier Next Door": applied_aerodynamics/ch08_high_speed_transonic.md
-      - "Ch 9: Bending Aluminum Without Breaking It": applied_aerodynamics/ch09_maneuvering_vg_and_loads.md
-      - "Ch 10: Meeting the Pavement & Weather": applied_aerodynamics/ch10_approach_landing_and_weather.md
-  - Douglas DC-3 (Duckworks — MSFS):
-      - Storytelling Guide: dc3_storytelling_guide.md
-      - Master Flight Tutorial: dc3_duckworks_tutorial.md
-  - Cirrus SR22T G6 (Working Title — MSFS):
-      - Storytelling Guide: sr22_storytelling_guide.md
-      - Master Flight Tutorial: sr22_msfs_tutorial.md
-  - Beechcraft Bonanza A36 / A36TC (Black Square — MSFS):
-      - Storytelling Guide: bonanza_storytelling_guide.md
-      - Master Flight Tutorial: bonanza_blacksquare_tutorial.md
-  - Beechcraft Baron 58 / 58P (Black Square — MSFS):
-      - Storytelling Guide: baron_storytelling_guide.md
-      - Master Flight Tutorial: baron_blacksquare_tutorial.md
-  - Lancair Legacy RG / Turbo / StarHawk (Flysimware — MSFS 2024):
-      - Storytelling Guide: lancair_legacy_storytelling_guide.md
-      - Master Flight Tutorial: lancair_legacy_flysimware_tutorial.md
-  - Piper M500 / FSR500 (FSReborn — MSFS):
-      - Storytelling Guide: m500_storytelling_guide.md
-      - Master Flight Tutorial: m500_fsreborn_tutorial.md
-  - Socata / Daher TBM 850 (Black Square — MSFS):
-      - Storytelling Guide: tbm850_storytelling_guide.md
-      - Master Flight Tutorial: tbm850_blacksquare_tutorial.md
-  - Pilatus PC-12/47 (SimWorks Studios — MSFS):
-      - Storytelling Guide: pc12_storytelling_guide.md
-      - Master Flight Tutorial: pc12_sws_tutorial.md
-  - ATR 72-600 / AT76 (DeltaWing — X-Plane 12):
-      - Storytelling Guide: at76_storytelling_guide.md
-      - Master Flight Tutorial: at76_deltawing_tutorial.md
-  - Embraer Phenom 300E (FSReborn — MSFS 2024):
-      - Storytelling Guide: phenom300e_storytelling_guide.md
-      - Master Flight Tutorial: phenom300e_fsreborn_tutorial.md
-  - Gates Learjet 35A (Flysimware — MSFS):
-      - Storytelling Guide: lj35a_storytelling_guide.md
-      - Master Flight Tutorial: lj35a_flysimware_tutorial.md
-  - Embraer Praetor 600 (Working Title — MSFS 2024):
-      - Storytelling Guide: praetor600_storytelling_guide.md
-      - Master Flight Tutorial: praetor600_workingtitle_tutorial.md
-  - Dassault Falcon 8X (Aerobask — X-Plane 12):
-      - Storytelling Guide: falcon8x_storytelling_guide.md
-      - Master Flight Tutorial: falcon8x_aerobask_tutorial.md
-  - Boeing 737 MAX 8 (iFly — MSFS):
-      - Storytelling Guide: b737max_storytelling_guide.md
-      - Master Flight Tutorial: b737max_ifly_tutorial.md
-  - Airbus A300-600R / RF (iniBuilds — MSFS):
-      - Storytelling Guide: a300_storytelling_guide.md
-      - Master Flight Tutorial: a300_inibuilds_tutorial.md
-  - Airbus A380-842 (FlyByWire A380X — MSFS):
-      - Storytelling Guide: a380_storytelling_guide.md
-      - Master Flight Tutorial: a380_flybywire_tutorial.md
+  - EPUB Library: epubs.md
+  - Books:
+      - "Sixteen Tons of Aluminum (Applied Aerodynamics)":
+          - Preface & Contents: books/applied_aerodynamics/index.md
+          - "Ch 1: The Ocean of Air": books/applied_aerodynamics/ch01_atmosphere_and_airspeed.md
+          - "Ch 2: How Wings Really Hold Up an Airplane": books/applied_aerodynamics/ch02_lift_circulation_and_stall.md
+          - "Ch 3: The Price of Staying Aloft": books/applied_aerodynamics/ch03_drag_power_and_backside.md
+          - "Ch 4: Trading Altitude, Speed, and Fuel": books/applied_aerodynamics/ch04_takeoff_climb_and_energy.md
+          - "Ch 5: Spinning Air and Burning Kerosene": books/applied_aerodynamics/ch05_propellers_turboprops_and_jets.md
+          - "Ch 6: Stability, Control & CG": books/applied_aerodynamics/ch06_stability_control_and_cg.md
+          - "Ch 7: When Half Your Engines Quit": books/applied_aerodynamics/ch07_multiengine_asymmetry.md
+          - "Ch 8: The Sound Barrier Next Door": books/applied_aerodynamics/ch08_high_speed_transonic.md
+          - "Ch 9: Bending Aluminum Without Breaking It": books/applied_aerodynamics/ch09_maneuvering_vg_and_loads.md
+          - "Ch 10: Meeting the Pavement & Weather": books/applied_aerodynamics/ch10_approach_landing_and_weather.md
+      - "The Invisible Ocean (Introduction to Flight)":
+          - Preface & Contents: books/the_invisible_ocean/index.md
+          - "Ch 1: The Dreamers & Bicycle Mechanics": books/the_invisible_ocean/ch01_the_bicycle_mechanics.md
+          - "Ch 2: A Fistful of Air": books/the_invisible_ocean/ch02_fundamental_thoughts.md
+          - "Ch 3: Climbing Out of the Ocean": books/the_invisible_ocean/ch03_the_standard_atmosphere.md
+          - "Ch 4: The Race, the Straw & the Sticky Blanket": books/the_invisible_ocean/ch04_basic_aerodynamics.md
+          - "Ch 5: The Secret Life of a Wing": books/the_invisible_ocean/ch05_airfoils_and_wings.md
+          - "Ch 6: The Great Accounting Game": books/the_invisible_ocean/ch06_airplane_performance.md
+          - "Ch 7: Balancing a Broomstick in a Hurricane": books/the_invisible_ocean/ch07_stability_and_control.md
+          - "Ch 8: Throwing Stuff Backward": books/the_invisible_ocean/ch08_propulsion.md
+          - "Ch 9: Throwing Yourself at the Ground": books/the_invisible_ocean/ch09_astronautics.md
+          - "Epilogue & Simulator Lab Index": books/the_invisible_ocean/ch10_epilogue_and_sim_index.md
+  - Guides:
+      - Douglas DC-3 (Duckworks — MSFS):
+          - Storytelling Guide: guides/dc3_storytelling_guide.md
+          - Master Flight Tutorial: guides/dc3_duckworks_tutorial.md
+      - Cirrus SR22T G6 (Working Title — MSFS):
+          - Storytelling Guide: guides/sr22_storytelling_guide.md
+          - Master Flight Tutorial: guides/sr22_msfs_tutorial.md
+      - Beechcraft Bonanza A36 / A36TC (Black Square — MSFS):
+          - Storytelling Guide: guides/bonanza_storytelling_guide.md
+          - Master Flight Tutorial: guides/bonanza_blacksquare_tutorial.md
+      - Beechcraft Baron 58 / 58P (Black Square — MSFS):
+          - Storytelling Guide: guides/baron_storytelling_guide.md
+          - Master Flight Tutorial: guides/baron_blacksquare_tutorial.md
+      - Lancair Legacy RG / Turbo / StarHawk (Flysimware — MSFS 2024):
+          - Storytelling Guide: guides/lancair_legacy_storytelling_guide.md
+          - Master Flight Tutorial: guides/lancair_legacy_flysimware_tutorial.md
+      - Piper M500 / FSR500 (FSReborn — MSFS):
+          - Storytelling Guide: guides/m500_storytelling_guide.md
+          - Master Flight Tutorial: guides/m500_fsreborn_tutorial.md
+      - Socata / Daher TBM 850 (Black Square — MSFS):
+          - Storytelling Guide: guides/tbm850_storytelling_guide.md
+          - Master Flight Tutorial: guides/tbm850_blacksquare_tutorial.md
+      - Pilatus PC-12/47 (SimWorks Studios — MSFS):
+          - Storytelling Guide: guides/pc12_storytelling_guide.md
+          - Master Flight Tutorial: guides/pc12_sws_tutorial.md
+      - ATR 72-600 / AT76 (DeltaWing — X-Plane 12):
+          - Storytelling Guide: guides/at76_storytelling_guide.md
+          - Master Flight Tutorial: guides/at76_deltawing_tutorial.md
+      - Embraer Phenom 300E (FSReborn — MSFS 2024):
+          - Storytelling Guide: guides/phenom300e_storytelling_guide.md
+          - Master Flight Tutorial: guides/phenom300e_fsreborn_tutorial.md
+      - Gates Learjet 35A (Flysimware — MSFS):
+          - Storytelling Guide: guides/lj35a_storytelling_guide.md
+          - Master Flight Tutorial: guides/lj35a_flysimware_tutorial.md
+      - Embraer Praetor 600 (Working Title — MSFS 2024):
+          - Storytelling Guide: guides/praetor600_storytelling_guide.md
+          - Master Flight Tutorial: guides/praetor600_workingtitle_tutorial.md
+      - Dassault Falcon 8X (Aerobask — X-Plane 12):
+          - Storytelling Guide: guides/falcon8x_storytelling_guide.md
+          - Master Flight Tutorial: guides/falcon8x_aerobask_tutorial.md
+      - Boeing 737 MAX 8 (iFly — MSFS):
+          - Storytelling Guide: guides/b737max_storytelling_guide.md
+          - Master Flight Tutorial: guides/b737max_ifly_tutorial.md
+      - Airbus A300-600R / RF (iniBuilds — MSFS):
+          - Storytelling Guide: guides/a300_storytelling_guide.md
+          - Master Flight Tutorial: guides/a300_inibuilds_tutorial.md
+      - Airbus A380-842 (FlyByWire A380X — MSFS):
+          - Storytelling Guide: guides/a380_storytelling_guide.md
+          - Master Flight Tutorial: guides/a380_flybywire_tutorial.md

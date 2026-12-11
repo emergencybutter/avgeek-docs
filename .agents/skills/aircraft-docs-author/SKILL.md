@@ -16,7 +16,7 @@ Create two complementary, technically rigorous Markdown guides for any aircraft 
 Confirm (or infer from the user's prompt) four details before drafting:
 1. **Aircraft & Engine/Variant:** Exact airframe and powerplant (e.g., Douglas DC-3 with Pratt & Whitney R-1830-92 Twin Wasps, Beechcraft Duke B60 with Lycoming TIO-541s, Grumman F-14B with GE F110s).
 2. **Simulator & Mod/Add-On:** Exact simulator and add-on (e.g., MSFS 2020/2024 + Duckworks Mod, MSFS + Black Square, X-Plane 12 + Hot Start, DCS + Heatblur).
-3. **Target Workspace / Repo:** Check if the workspace is an MkDocs Material repository (has `mkdocs.yml` and `docs/`, such as `avgeek-docs`). If so, place generated docs inside `docs/` and match existing conventions.
+3. **Target Workspace / Repo:** Check if the workspace is an MkDocs Material repository (has `mkdocs.yml` and `docs/`, such as `avgeek-docs`). If so, place generated aircraft guides inside `docs/guides/` (and multi-chapter books inside `docs/books/<book_slug>/`) to match existing conventions.
 4. **Publishing Intent:** Check whether the user also wants `mkdocs.yml`, `docs/index.md`, and `README.md` updated and/or changes committed and pushed. **Never** commit/push to GitHub unless the user explicitly asks; otherwise prepare the files locally and ask.
 
 ---
@@ -53,7 +53,7 @@ Use clean lowercase `snake_case` filenames (never name the storytelling file aft
 - Tutorial: `<aircraft_slug>_<mod_slug>_tutorial.md` (e.g., `dc3_duckworks_tutorial.md`)
 - Storytelling Guide: `<aircraft_slug>_storytelling_guide.md` (e.g., `dc3_storytelling_guide.md`)
 
-Place both files in `docs/` when inside an MkDocs repo, or in the requested workspace directory otherwise.
+Place both files in `docs/guides/` when inside an MkDocs repo, or in the requested workspace directory otherwise.
 
 ---
 
