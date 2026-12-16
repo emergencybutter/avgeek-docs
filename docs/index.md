@@ -2,7 +2,7 @@
 
 Welcome to **AvGeek Docs** — deep-dive flight simulator manuals, first-principles aviation physics, and historical storytelling across classic radials, high-performance pistons, single and regional turboprops, light and ultra-long-range business jets, and narrowbody & superjumbo airliners.
 
-Every aircraft comes as a paired set: a **Storytelling Physics & History Guide** explaining *why* the airplane works the way it does, and a structured **Master Flight Tutorial** from Cold & Dark to Shutdown.
+Every aircraft comes as a paired set: a **Storytelling Physics, Engineering & History Guide** explaining *why* the airplane works the way it does, and a structured **Master Flight Tutorial** from Cold & Dark to Shutdown.
 
 Every book and guide is also available as a downloadable **EPUB 3** e-book — browse them individually below or visit the full [:material-book-arrow-down: EPUB Library](epubs.md).
 
@@ -377,6 +377,28 @@ Every book and guide is also available as a downloadable **EPUB 3** e-book — b
     Complete iFly 737 MAX8 guide—dual EFB/SimBrief setup, magenta throttle-sync arc, Collins 15.1" flight deck & HUD, FAA AD 2023-17197 anti-ice limit, LNAV/VNAV/MCP ops, autoland, and LEAP-1B limits.
 
     [:octicons-arrow-right-24: Read Flight Tutorial](guides/b737max_ifly_tutorial.md) &nbsp;·&nbsp; [:material-book-arrow-down: EPUB](epubs/guides/b737max_ifly_tutorial.epub)
+
+</div>
+
+### Airbus A320-251N (A320neo) *(FlyByWire A32NX — MSFS 2020 / 2024)*
+
+<div class="grid cards" markdown>
+
+-   :material-book-open-page-variant:{ .lg .middle } **Storytelling Guide**
+
+    ---
+
+    *"Why Is There a Barking Dog Under the Floor—and Why Won't This Airplane Let Me Stall?"* — 78-inch woven-carbon LEAP-1A26s, PTU hydraulics, 5-tank bending relief, Flare Law, and US Airways 1549.
+
+    [:octicons-arrow-right-24: Read Storytelling Guide](guides/a320neo_storytelling_guide.md) &nbsp;·&nbsp; [:material-book-arrow-down: EPUB](epubs/guides/a320neo_storytelling_guide.epub)
+
+-   :material-clipboard-check-outline:{ .lg .middle } **Master Flight Tutorial**
+
+    ---
+
+    FlyByWire A32NX manual—flyPadOS 3 detent calibration, TCA binding fix, `DIFRIP` MCDU flow, bowed-rotor LEAP start, `CALLS -> ALL`, SimBridge terrain/Web MCDU, CAT III autoland, and full limits.
+
+    [:octicons-arrow-right-24: Read Flight Tutorial](guides/a320neo_flybywire_tutorial.md) &nbsp;·&nbsp; [:material-book-arrow-down: EPUB](epubs/guides/a320neo_flybywire_tutorial.epub)
 
 </div>
 

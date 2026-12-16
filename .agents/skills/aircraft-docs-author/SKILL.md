@@ -1,13 +1,13 @@
 ---
 name: aircraft-docs-author
-description: Author a paired set of comprehensive flight simulator documents for any aircraft type and simulation mod/add-on — (1) a structured Cold & Dark to Shutdown Master Flight Tutorial and (2) a first-principles storytelling physics, quirks, and history guide — with optional MkDocs Material / GitHub Pages integration. Use when the user asks to write aircraft documentation, flight manuals, tutorials, or storytelling guides for an aircraft and flight sim mod (MSFS, X-Plane, DCS, etc.).
+description: Author a paired set of comprehensive flight simulator documents for any aircraft type and simulation mod/add-on — (1) a structured Cold & Dark to Shutdown Master Flight Tutorial and (2) a first-principles storytelling physics, engineering, quirks, and history guide — with optional MkDocs Material / GitHub Pages integration. Use when the user asks to write aircraft documentation, flight manuals, tutorials, or storytelling guides for an aircraft and flight sim mod (MSFS, X-Plane, DCS, etc.).
 ---
 # Aircraft Docs Author (Tutorial + Storytelling Pair)
 
 Create two complementary, technically rigorous Markdown guides for any aircraft type and flight simulator mod/add-on:
 
 1. **Master Flight Tutorial** (`<aircraft_slug>_<mod_slug>_tutorial.md`) — A structured, phase-by-phase cockpit manual from Cold & Dark to Shutdown with checklists, flow diagrams, approach schedules, and operating-limit tables.
-2. **Storytelling Physics & History Guide** (`<aircraft_slug>_storytelling_guide.md`) — A narrative, first-principles walk through the exact same flight and technical depth, explaining *why* every lever, procedure, and limit obeys physics, interwoven with verified historical anecdotes about the real aircraft.
+2. **Storytelling Physics, Engineering & History Guide** (`<aircraft_slug>_storytelling_guide.md`) — A narrative, first-principles walk through the exact same flight and technical depth, explaining *why* every lever, procedure, and limit obeys physics and engineering, interwoven with verified historical anecdotes about the real aircraft.
 
 ---
 
@@ -84,7 +84,7 @@ Follow this structure for `<aircraft_slug>_<mod_slug>_tutorial.md`:
 
 ---
 
-## Step 5: Author Document 2 — Storytelling Physics & History Guide
+## Step 5: Author Document 2 — Storytelling Physics, Engineering & History Guide
 
 Follow these principles for `<aircraft_slug>_storytelling_guide.md`:
 

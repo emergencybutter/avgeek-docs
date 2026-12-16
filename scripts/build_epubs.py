@@ -114,7 +114,7 @@ def discover_guides(output_dir: Path) -> List[ExportItem]:
         title, subtitle = extract_title_subtitle(md_path, slug)
         if not subtitle:
             if slug.endswith("_storytelling_guide"):
-                subtitle = "Storytelling Physics & History Guide"
+                subtitle = "Storytelling Physics, Engineering & History Guide"
             elif slug.endswith("_tutorial"):
                 subtitle = "Master Flight Tutorial (Cold & Dark to Shutdown)"
         items.append(
