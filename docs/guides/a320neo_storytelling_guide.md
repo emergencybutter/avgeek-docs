@@ -237,6 +237,20 @@ Six glass screens go dark. Down in the belly, the PTU is finally asleep. Not bad
 
 ---
 
+## Epilogue: Meet the Siblings — Why the A319neo and A321neo Fly So Differently
+
+Before you walk up the jetbridge, look out the terminal window at the two gates flanking your A320neo: a stubby **A319neo** on the left, and a sleek, stretch-limousine **A321neo** on the right. Every pilot rated on the A320neo can legally climb into either cockpit tomorrow morning—yet physics ensures the three siblings have wildly different personalities:
+
+- **The A319neo (`33.84 m`, 75.5 t MTOW, up to 3,700 NM):** Chop **3.73 meters** out of the fuselage while keeping the exact same **122.6 m²** wing, **35.80 m** Sharklets, and 5-tank fuel bay, and wing loading ($W/S$) plummets. Powered by ~24,000-lbf `LEAP-1A23/24` engines, the A319neo climbs like a homesick angel out of hot, high-altitude airports, turns inside a nimble **20.5-meter** radius, lands slow (~122–135 KIAS), and enjoys a forgiving **13.9° compressed / 15.5° extended** tailstrike limit!
+- **The A321neo / LR / XLR (`44.51 m`, 93.5 t to 101 t MTOW, up to 4,700 NM):** Stretch the fuselage by **6.94 meters** (+4.27 m forward of the wing, +2.67 m aft), boost thrust up to **32,000–35,000 lbf** (`LEAP-1A30/32/33/35A`), and almost every structural and aerodynamic assumption changes:
+  1. **Double-Slotted Fowler Flaps:** Lifting up to **101 tonnes** off normal runways required a reinforced **128 m²** wing with **double-slotted flaps**—channeling high-energy under-wing air through two successive slots so the wing generates massive lift at just **25°** `CONF FULL` deflection (further optimized on the XLR) while raising $V_{FE}$ limits (`243 / 225 / 215 / 195 / 186 kt` on A321neo) to match heavier **140–155 KIAS** approaches!
+  2. **No Outer Wing Tanks—Jet Pumps, ACTs & the XLR Rear Center Tank:** The A321 deletes the A319/A320's outer wing tanks entirely, replacing them with two large unified wing tanks fed from the center tank via **Venturi jet pumps**. To conquer 4,000 NM transatlantic routes, the **A321LR** bolts up to **three removable Additional Center Tanks (ACTs)** in the cargo holds (97 t MTOW); to reach an astonishing **4,700 NM**, the **A321XLR** integrates a permanent **12,900-liter Rear Center Tank (RCT)** straight into the aft fuselage belly (101 t MTOW)—effectively replacing the Boeing 757 on thin intercontinental routes!
+  3. **Tail Swing & The 9.7° Tailstrike Ceiling:** That extra 2.67 meters of aft tailcone pushes the minimum turning radius to **27.5 meters** (making the **tail** swing wider than the wingtips during tight taxi turns!) and shrinks the geometric tailstrike limit from **11.7°** (A320) down to just **9.7° compressed / 11.2° extended**. On the A321, you rotate gently at **2°–2.5°/s** and fly a crisp, shallow **4.5°–5.5°** touchdown flare—never pulling back to salvage a bounce!
+
+*(Want to fly all three classic CEO siblings—including dual **CFM56-5B** and **IAE V2500-A5** engines and A321 **ACT** fuel management? Check out the paired **Fenix A320ceo Family** guides!)*
+
+---
+
 ## Pocket Reference — All the Numbers on One Napkin (Airbus A320-251N / LEAP-1A26)
 
 ### 1. Power, Thrust Detent & Configuration Schedule

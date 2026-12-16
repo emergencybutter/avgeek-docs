@@ -380,6 +380,28 @@ Every book and guide is also available as a downloadable **EPUB 3** e-book — b
 
 </div>
 
+### Airbus A320ceo Family — A319 / A320 / A321 *(Fenix Simulations — MSFS 2020 / 2024)*
+
+<div class="grid cards" markdown>
+
+-   :material-book-open-page-variant:{ .lg .middle } **Storytelling Guide**
+
+    ---
+
+    *"One Cockpit, Three Lengths, Two Souls"* — CFM56-5B vs. IAE V2500-A5 EPR, A321 double-slotted flaps & jet-pump ACT fuel, 9.7° tailstrike math, A319 pocket rockets, and JetBlue 292.
+
+    [:octicons-arrow-right-24: Read Storytelling Guide](guides/a320ceo_storytelling_guide.md) &nbsp;·&nbsp; [:material-book-arrow-down: EPUB](epubs/guides/a320ceo_storytelling_guide.epub)
+
+-   :material-clipboard-check-outline:{ .lg .middle } **Master Flight Tutorial**
+
+    ---
+
+    Fenix A320 Base & A319/A321 Expansion (V3) manual—MCDU throttle calibration, CFM vs. IAE starts & limits, 0–2 ACTs, Virtual Purser/FAP, ANC audio, variant approach ladders, and full limits.
+
+    [:octicons-arrow-right-24: Read Flight Tutorial](guides/a320ceo_fenix_tutorial.md) &nbsp;·&nbsp; [:material-book-arrow-down: EPUB](epubs/guides/a320ceo_fenix_tutorial.epub)
+
+</div>
+
 ### Airbus A320-251N (A320neo) *(FlyByWire A32NX — MSFS 2020 / 2024)*
 
 <div class="grid cards" markdown>

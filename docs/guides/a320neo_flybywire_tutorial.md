@@ -497,6 +497,28 @@ If this is the last leg of the day:
 
 ---
 
+## Family Context: Significant Differences in the A319neo & A321neo (LR / XLR)
+
+All three NEO siblings share the same **Common Type Rating**, **35.80-meter** Sharklet wingspan, **3.95-meter** fuselage width, and **LEAP-1A / PW1100G** cockpit layout—yet stepping from the A320neo into the shorter **A319neo** or stretched **A321neo / LR / XLR** introduces major mechanical, aerodynamic, and procedural differences:
+
+| Feature / Parameter | A319neo (`A19N`) | A320neo (`A20N`) | A321neo / LR / XLR (`A21N`) |
+|:--- |:--- |:--- |:--- |
+| **Fuselage Length** | **33.84 m** (−3.73 m vs. A320) | **37.57 m** (baseline) | **44.51 m** (+6.94 m: +4.27 m fwd, +2.67 m aft) |
+| **Typical Seating / Max** | 120–160 pax (1 overwing exit/side; 2 high-density) | 150–186 pax (2 overwing exits/side) | 180–244 pax (**Airbus Cabin Flex** doors/exits) |
+| **MTOW / Range** | **75.5 t** · up to **3,700 NM** | **79.0 t** · up to **3,400 NM** | **93.5 t** (std) · **97.0 t** (LR, 4,000 NM) · **101.0 t** (XLR, **4,700 NM**) |
+| **LEAP-1A Thrust Rating** | `LEAP-1A23`/`1A24` (~24,000 lbf) | `LEAP-1A26` (**27,120 lbf**) | `LEAP-1A30`/`1A32`/`1A33`/`1A35A` (**32,000–35,000 lbf**) |
+| **Flap Architecture & $V_{FE}$** | Single-slotted (`230 / 215 / 200 / 185 / 177 kt`) | Single-slotted (`230 / 215 / 200 / 185 / 177 kt`) | **Double-slotted** (128 m² wing; `243 / 225 / 215 / 195 / 186 kt` A321neo) |
+| **Fuel System Architecture** | **5 integral tanks** (Ctr + 2 Inner + 2 Outer; 750 kg gravity transfer) | **5 integral tanks** (Ctr + 2 Inner + 2 Outer; 750 kg gravity transfer) | **3 integral tanks (NO Outer Tanks!)** + Ctr Jet-Pump Transfer + up to **3 ACTs** (LR) or **12,900 L permanent Rear Center Tank [RCT]** (XLR) |
+| **Tailstrike Pitch (Comp / Ext)** | **13.9°** / **15.5°** *(most forgiving)* | **11.7°** / **13.5°** | **9.7°** / **11.2°** *(critical—shallow 4.5°–5.5° touchdown!)* |
+| **Min Turning Radius** | **20.5 m** *(wingtip-limited)* | **~22.0 m** *(wingtip-limited)* | **27.5 m** *(tail-swing-limited!)* |
+
+> [!NOTE]
+> **Key Operational Takeaways Across the NEO Family:**
+> - **A319neo ("Hot-and-High Climber"):** Pairing the full **122.6 m²** wing and 5-tank fuel capacity with a 3.73-meter shorter fuselage yields low wing loading, fierce climb performance, lower approach speeds (~122–135 KIAS), and generous tailstrike clearance—making it ideal for high-elevation or short-runway fields.
+> - **A321neo / LR / XLR ("Narrowbody Widebody"):** Its **double-slotted Fowler flaps** (achieving massive lift at just 25° `CONF FULL` deflection, revised further on the 101-tonne XLR) enable higher $V_{FE}$ limits for heavier **140–155 KIAS** approaches, while its **3-tank + ACT/RCT** fuel system eliminates outer wing tanks completely and transfers belly/rear-fuselage fuel into the center tank and onward via Venturi jet pumps. On the ground, expect **tail swing beyond the wingtips**; on takeoff and landing, rotate gently (**2°–2.5°/s**) and fly a shallow flare to stay well clear of the **9.7° compressed tailstrike limit**.
+
+---
+
 ## Quick-Reference Sheet — Airbus A320-251N (CFM LEAP-1A26)
 
 ### 1. Power, Thrust Detent & Configuration Schedule

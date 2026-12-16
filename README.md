@@ -31,6 +31,7 @@ Aviation and flight simulator documentation, cockpit tutorials, and first-princi
 | **Embraer Praetor 600** *(Working Title / Expert Series 03)* | MSFS 2024 | [Storytelling Guide](docs/guides/praetor600_storytelling_guide.md) | [Flight Tutorial](docs/guides/praetor600_workingtitle_tutorial.md) |
 | **Dassault Falcon 8X** *(Aerobask)* | X-Plane 12 | [Storytelling Guide](docs/guides/falcon8x_storytelling_guide.md) | [Flight Tutorial](docs/guides/falcon8x_aerobask_tutorial.md) |
 | **Boeing 737 MAX 8** *(iFly 737 MAX8)* | MSFS 2020 / 2024 | [Storytelling Guide](docs/guides/b737max_storytelling_guide.md) | [Flight Tutorial](docs/guides/b737max_ifly_tutorial.md) |
+| **Airbus A320ceo Family (A319 / A320 / A321)** *(Fenix Simulations)* | MSFS 2020 / 2024 | [Storytelling Guide](docs/guides/a320ceo_storytelling_guide.md) | [Flight Tutorial](docs/guides/a320ceo_fenix_tutorial.md) |
 | **Airbus A320-251N (A320neo)** *(FlyByWire A32NX)* | MSFS 2020 / 2024 | [Storytelling Guide](docs/guides/a320neo_storytelling_guide.md) | [Flight Tutorial](docs/guides/a320neo_flybywire_tutorial.md) |
 | **Airbus A300-600R / RF** *(iniBuilds)* | MSFS 2020 / 2024 | [Storytelling Guide](docs/guides/a300_storytelling_guide.md) | [Flight Tutorial](docs/guides/a300_inibuilds_tutorial.md) |
 | **Airbus A380-842** *(FlyByWire A380X)* | MSFS 2020 / 2024 | [Storytelling Guide](docs/guides/a380_storytelling_guide.md) | [Flight Tutorial](docs/guides/a380_flybywire_tutorial.md) |
